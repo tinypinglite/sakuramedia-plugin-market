@@ -11,11 +11,11 @@
   "official": true,
   "source": "external",
   "latest": {
-    "version": "0.2.19",
+    "version": "0.2.20",
     "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.2.19/sakuramedia_local_provider-0.2.19.zip",
-    "sha256": "2979812a5f63ea19c7c8aae63552370cfc02afeb3d860a4050eaa264b7e88dcb",
-    "published_at": "2026-11-28T07:51:03Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.2.20/sakuramedia_local_provider-0.2.20.zip",
+    "sha256": "227e473d594b5d7ea63ee2efadcd797ce43635534752f248e63cf00669d230df",
+    "published_at": "2026-11-29T13:13:45Z"
   },
   "display_name_i18n": {
     "zh-CN": "本地存储与 qBittorrent",
