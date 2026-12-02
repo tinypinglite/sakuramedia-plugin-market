@@ -103,12 +103,18 @@ def fail(identifier: str, message: str) -> None:
     raise ValueError(f"{identifier}: {message}")
 
 
-def external_tag_version(plugin_id: str, tag: object) -> str | None:
+def external_tag_version(
+    plugin_id: str,
+    tag: object,
+    *,
+    allow_bare_v: bool = True,
+) -> str | None:
     """从 Release tag 解析版本号：单插件仓 ``v1.2.3``、monorepo ``<id>-v1.2.3``。"""
     if not isinstance(tag, str):
         return None
     value = tag.strip()
-    for prefix in (f"{plugin_id}-v", "v"):
+    prefixes = (f"{plugin_id}-v", "v") if allow_bare_v else (f"{plugin_id}-v",)
+    for prefix in prefixes:
         if value.startswith(prefix):
             version = value[len(prefix) :]
             return version if VERSION_RE.fullmatch(version) else None
@@ -129,17 +135,32 @@ def select_external_release(
 ) -> tuple[dict, str]:
     """挑出该插件最新的、构建产物已就绪的正式 Release。
 
-    monorepo 里其他插件的 tag 直接忽略；刚发布、流水线还没传 zip 的版本先跳过，
-    等下一轮同步再收，避免发版窗口里把整个市场同步打挂。
+    monorepo 里若存在带 ``<plugin_id>-v`` 前缀的 tag，则只匹配前缀 tag，
+    避免把同仓历史遗留的裸 ``v*`` Release 误匹配到其他插件。
+    刚发布、流水线还没传 zip 的版本先跳过，等下一轮同步再收。
     """
+    formal = [
+        release
+        for release in releases
+        if isinstance(release, dict)
+        and not release.get("draft")
+        and not release.get("prerelease")
+    ]
+    has_prefixed = any(
+        external_tag_version(
+            plugin_id, release.get("tag_name"), allow_bare_v=False
+        )
+        is not None
+        for release in formal
+    )
+    allow_bare_v = not has_prefixed
+
     best: tuple[tuple[int, int, int], dict, str] | None = None
     pending: list[str] = []
-    for release in releases:
-        if not isinstance(release, dict):
-            continue
-        if release.get("draft") or release.get("prerelease"):
-            continue
-        version = external_tag_version(plugin_id, release.get("tag_name"))
+    for release in formal:
+        version = external_tag_version(
+            plugin_id, release.get("tag_name"), allow_bare_v=allow_bare_v
+        )
         if version is None:
             continue
         if not zip_assets(release):
