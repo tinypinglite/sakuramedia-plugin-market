@@ -1,0 +1,13 @@
+{
+  "plugin_id": "sakuramedia_new_more_movies",
+  "display_name": "SakuraMedia 更多影片",
+  "description": "匿名抓取 JavDB 有码最新列表追新，并按 DMM 历史收藏榜分批补库，持续扩展可浏览的影片列表。",
+  "author": "SakuraMedia",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
+  "categories": [
+    "discovery"
+  ],
+  "official": true,
+  "source": "external"
+}
