@@ -8,6 +8,7 @@ on:
       - 'releases/**'
       - 'skills/**'
       - 'index.json'
+      - 'app-releases.json'
       - '.github/workflows/pages.yml'
   # GITHUB_TOKEN 的推送不会触发 push 工作流，定时同步后单独补一次部署
   workflow_run:

@@ -6,6 +6,7 @@ on:
       - 'plugins/**'
       - 'releases/**'
       - 'skills/**'
+      - 'app-releases.json'
       - 'scripts/**'
       - 'schema/**'
       - '.github/workflows/validate.yml'
@@ -17,6 +18,7 @@ on:
       - 'plugins/**'
       - 'releases/**'
       - 'skills/**'
+      - 'app-releases.json'
       - 'scripts/**'
       - 'schema/**'
 

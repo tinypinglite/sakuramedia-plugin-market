@@ -4,7 +4,7 @@
 
 SakuraMedia 插件市场的索引仓库。SakuraMedia 客户端在「系统设置 → 插件 → 插件市场」读取本仓库的 [`index.json`](index.json)，展示插件列表、下载安装包并一键安装或更新。
 
-- 默认市场源：`https://raw.githubusercontent.com/tinypinglite/sakuramedia-plugin-market/main/index.json`
+- 默认市场源：`https://tinypinglite.github.io/sakuramedia-plugin-market/index.json`
 - 插件在 SakuraMedia 后端进程内运行。多数官方插件以编译产物经本仓库 Release 分发；`sakuramedia_local_provider` 源码公开、安装包在其公开仓库 Release 中发布，本仓库只做索引。社区插件收录其公开仓库的 Release 安装包。
 
 

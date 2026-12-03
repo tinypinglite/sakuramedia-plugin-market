@@ -4,7 +4,7 @@
 
 Index repository for the SakuraMedia plugin market. SakuraMedia clients read this repository's [`index.json`](index.json) from "System Settings → Plugins → Plugin Market" to display the plugin list, download packages, and install or update plugins with one click.
 
-- Default market source: `https://raw.githubusercontent.com/tinypinglite/sakuramedia-plugin-market/main/index.json`
+- Default market source: `https://tinypinglite.github.io/sakuramedia-plugin-market/index.json`
 - Plugins run inside the SakuraMedia backend process. Most official plugins are distributed as compiled artifacts through Releases in this repository; `sakuramedia_local_provider` is open source and publishes its packages in its own public repository, while this repository only indexes it. Community plugins point to release packages in their public repositories.
 
 ## Submitting a plugin

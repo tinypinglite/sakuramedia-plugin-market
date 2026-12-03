@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""校验 plugins/*.json、releases/*.json 与 skills/index.json 的静态元数据（PR 与 CI 使用）。"""
+"""校验 plugins/*.json、releases/*.json、skills/index.json 与 app-releases.json 的静态元数据（PR 与 CI 使用）。"""
 
 from __future__ import annotations
 
@@ -22,6 +22,8 @@ ROOT = Path(__file__).resolve().parent.parent
 PLUGINS_DIR = ROOT / "plugins"
 RELEASES_DIR = ROOT / "releases"
 SKILLS_DIR = ROOT / "skills"
+APP_RELEASES_PATH = ROOT / "app-releases.json"
+APP_RELEASE_CHANNELS = ("frontend", "backend")
 SKILL_NAME_RE = re.compile(r"^[a-z][a-z0-9-]*$")
 OFFICIAL_SKILL_NAME_PREFIX = "sakuramedia-"
 OFFICIAL_SKILL_AUTHOR = "SakuraMedia"
@@ -404,6 +406,43 @@ def validate_skills() -> list[str]:
     return errors
 
 
+def validate_app_releases() -> list[str]:
+    """校验 app-releases.json：前后端最新正式版静态清单。"""
+    if not APP_RELEASES_PATH.is_file():
+        return []
+    try:
+        data = json.loads(APP_RELEASES_PATH.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        return [f"app-releases.json: JSON 解析失败: {error}"]
+    if not isinstance(data, dict):
+        return ["app-releases.json: 顶层必须是对象"]
+
+    errors: list[str] = []
+    schema_version = data.get("schema_version")
+    if isinstance(schema_version, bool) or schema_version != 1:
+        errors.append(f"app-releases.json: schema_version 必须是 1: {schema_version!r}")
+
+    updated_at = data.get("updated_at")
+    if not isinstance(updated_at, str) or not updated_at or not _valid_timestamp(updated_at):
+        errors.append(f"app-releases.json: updated_at 必须是非空 ISO 时间: {updated_at!r}")
+
+    for channel in APP_RELEASE_CHANNELS:
+        entry = data.get(channel)
+        if not isinstance(entry, dict):
+            errors.append(f"app-releases.json: 缺少 {channel} 对象")
+            continue
+        repo = entry.get("repo")
+        if not isinstance(repo, str) or not REPO_RE.fullmatch(repo):
+            errors.append(f"app-releases.json: {channel}.repo 必须是 owner/name 格式: {repo!r}")
+        tag = entry.get("tag_name")
+        if not isinstance(tag, str) or not tag.startswith("v") or not VERSION_RE.fullmatch(tag[1:]):
+            errors.append(f"app-releases.json: {channel}.tag_name 必须是 v<x.y.z>: {tag!r}")
+        if not _valid_timestamp(entry.get("published_at")):
+            errors.append(f"app-releases.json: {channel}.published_at 必须是 ISO 时间或 null")
+
+    return errors
+
+
 def main() -> int:
     errors: list[str] = []
     seen: set[str] = set()
@@ -441,6 +480,7 @@ def main() -> int:
         errors.extend(validate_release(path, data, plugins_by_id))
 
     errors.extend(validate_skills())
+    errors.extend(validate_app_releases())
 
     if errors:
         for error in errors:

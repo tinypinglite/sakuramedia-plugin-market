@@ -36,6 +36,7 @@ jobs:
             args="--source external"
           fi
           python3 scripts/build_index.py $args
+          python3 scripts/sync_app_releases.py
       - name: Validate metadata
         run: python3 scripts/validate_metadata.py
       - name: Commit changes
