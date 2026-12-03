@@ -9,5 +9,20 @@
     "discovery"
   ],
   "official": true,
-  "source": "external"
+  "source": "external",
+  "display_name_i18n": {
+    "zh-CN": "SakuraMedia 更多影片",
+    "en": "SakuraMedia More Movies"
+  },
+  "description_i18n": {
+    "zh-CN": "匿名抓取 JavDB 有码最新列表追新，并按 DMM 历史收藏榜分批补库，持续扩展可浏览的影片列表。",
+    "en": "Anonymously tracks latest JavDB censored releases and gradually imports popular historical titles from DMM bookmark rankings."
+  },
+  "latest": {
+    "version": "0.0.1",
+    "host_api_version": 18,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_new_more_movies-v0.0.1/sakuramedia_new_more_movies-0.0.1.zip",
+    "sha256": "ead385b96e1c887172347f63a531bbd642b59e62d0e3a10378d00d54902deb41",
+    "published_at": "2026-12-03T02:53:34Z"
+  }
 }
