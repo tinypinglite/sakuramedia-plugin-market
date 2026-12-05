@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.0.5",
-  "name": "SakuraMedia 影片文案抓取与翻译 v0.0.5",
-  "body": "## ⚡ 性能提升\n- 大幅降低全量扫描、抓取、翻译与写回过程中的峰值内存占用：不再一次性把全部历史缓存和待办任务加载到内存，改用本地临时队列按优先级分批流式处理，更适合大媒体库与低内存环境长期运行。",
-  "published_at": "2026-11-30T09:02:27Z",
+  "tag_name": "v0.0.6",
+  "name": "SakuraMedia 影片文案抓取与翻译 v0.0.6",
+  "body": "## ✨ 体验优化\n- 预设开箱即用的 DeepSeek 翻译配置：服务地址和默认模型已预先填好（DeepSeek 官方地址与高性价比的 deepseek-flash 模型），接口类型和超时等其余选项也已默认选好；需要翻译时开启开关并填入自己的 API 密钥即可使用。\n- 调整配置项排列顺序，并为每个配置项补充中文和英文界面提示，说明地址格式、密钥获取方式和适用场景；使用默认 DeepSeek 翻译但漏填密钥时，会在保存时直接提示。\n- 新增「思考强度」设置，DeepSeek 默认关闭思考，翻译更快也更省额度；需要时可在配置页调整，或选择由服务商自行决定。已经配置过其他服务商的用户不受影响，原有配置保持不变。\n- 优化翻译提示词：人名在标题和简介里统一保留日文原样，译文里不再夹杂日文假名和英文单词，简介不再在结尾追加原文没有的总结口号。",
+  "published_at": "2026-12-05T14:54:16Z",
   "assets": [
     {
-      "name": "sakuramedia_movie_scrape_translate-0.0.5.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_movie_scrape_translate-v0.0.5/sakuramedia_movie_scrape_translate-0.0.5.zip",
-      "digest": "sha256:8a792b180e3008f5df6c7f4b9076aca74a897232cfd6ed98d6e59a617d141812"
+      "name": "sakuramedia_movie_scrape_translate-0.0.6.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_movie_scrape_translate-v0.0.6/sakuramedia_movie_scrape_translate-0.0.6.zip",
+      "digest": "sha256:3d7a6cac76fdcb85b4fb160bb59a8f0362d8e6e6c86c5fe31f863a240c01bdb4"
     }
   ]
 }

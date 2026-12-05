@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T15:09:01Z",
+  "updated_at": "2026-12-05T14:54:17Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -382,11 +382,11 @@
       ],
       "official": true,
       "latest": {
-        "version": "0.0.5",
+        "version": "0.0.6",
         "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_movie_scrape_translate-v0.0.5/sakuramedia_movie_scrape_translate-0.0.5.zip",
-        "sha256": "8a792b180e3008f5df6c7f4b9076aca74a897232cfd6ed98d6e59a617d141812",
-        "published_at": "2026-11-30T09:02:27Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_movie_scrape_translate-v0.0.6/sakuramedia_movie_scrape_translate-0.0.6.zip",
+        "sha256": "3d7a6cac76fdcb85b4fb160bb59a8f0362d8e6e6c86c5fe31f863a240c01bdb4",
+        "published_at": "2026-12-05T14:54:16Z"
       },
       "source": "market"
     },
