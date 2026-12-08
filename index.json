@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:54:17Z",
+  "updated_at": "2026-12-09T03:47:36Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -207,18 +207,19 @@
       "display_name": "SakuraMedia JavDB 评论",
       "description": "按番号从 JavDB 提供影片评论，支持分页和最新/最热排序；需要配置 JavDB 账号。",
       "author": "SakuraMedia",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "other"
       ],
       "official": true,
+      "source": "external",
       "latest": {
-        "version": "0.1.1",
+        "version": "0.1.2",
         "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_comment-v0.1.1/sakuramedia_javdb_comment-0.1.1.zip",
-        "sha256": "fe340fd8c8ed44077069431c1810d3ddc5134d65b57729632155d017a6eeae15",
-        "published_at": "2026-11-17T07:05:30Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javdb_comment-v0.1.2/sakuramedia_javdb_comment-0.1.2.zip",
+        "sha256": "eb3891f1564215d33ed580e6e1a973a9c417e543ea414160c8ac9f4aa4bdf12c",
+        "published_at": "2026-12-09T03:46:10Z"
       },
       "display_name_i18n": {
         "zh-CN": "SakuraMedia JavDB 评论",
@@ -227,8 +228,7 @@
       "description_i18n": {
         "zh-CN": "按番号从 JavDB 提供影片评论，支持分页和最新/最热排序；需要配置 JavDB 账号。",
         "en": "Provides JavDB movie reviews by movie number with pagination and latest/hottest sorting; requires a JavDB account."
-      },
-      "source": "market"
+      }
     },
     {
       "plugin_id": "sakuramedia_javdb_ranking",

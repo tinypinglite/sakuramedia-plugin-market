@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.1",
-  "name": "SakuraMedia JavDB 评论 v0.1.1",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T07:05:30Z",
+  "tag_name": "v0.1.2",
+  "name": "SakuraMedia JavDB 评论 v0.1.2",
+  "body": "## 📝 已知限制\n- **此插件登录已失效，暂不可使用。** 原有的 JavDB 账号密码登录方式现已无法正常获取登录状态，安装或升级后暂时无法拉取影片评论。\n\n## ✨ 体验优化\n- 插件已迁移至 SakuraMedia 开源插件仓库，改为纯源码形式公开分发，方便查阅实现或在社区中自行适配修复。\n",
+  "published_at": "2026-12-09T03:46:10Z",
   "assets": [
     {
-      "name": "sakuramedia_javdb_comment-0.1.1.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_comment-v0.1.1/sakuramedia_javdb_comment-0.1.1.zip",
-      "digest": "sha256:fe340fd8c8ed44077069431c1810d3ddc5134d65b57729632155d017a6eeae15"
+      "name": "sakuramedia_javdb_comment-0.1.2.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javdb_comment-v0.1.2/sakuramedia_javdb_comment-0.1.2.zip",
+      "digest": "sha256:eb3891f1564215d33ed580e6e1a973a9c417e543ea414160c8ac9f4aa4bdf12c"
     }
   ]
 }
