@@ -3,18 +3,18 @@
   "display_name": "SakuraMedia SubtitleCat 中文字幕",
   "description": "为已有影片抓取 zh-CN 字幕，支持手动抓取单部影片和定时处理已订阅影片。",
   "author": "tinypinglite",
-  "repo": "tinypinglite/sakuramedia-plugin-market",
-  "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
   "categories": [
     "subtitle"
   ],
   "official": true,
+  "source": "external",
   "latest": {
-    "version": "0.2.6",
+    "version": "0.2.7",
     "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_subtitlecat-v0.2.6/sakuramedia_subtitlecat-0.2.6.zip",
-    "sha256": "0a51226952548d164f828ec3c3ee9a2d243a59bb8dd4ad9c190eeda54501d1b4",
-    "published_at": "2026-11-17T07:16:41Z"
-  },
-  "source": "market"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_subtitlecat-v0.2.7/sakuramedia_subtitlecat-0.2.7.zip",
+    "sha256": "207d85c6791231f7dd39d714312a2e69bcfad8d8a5df0774febc47965e8b4018",
+    "published_at": "2026-12-09T07:03:44Z"
+  }
 }

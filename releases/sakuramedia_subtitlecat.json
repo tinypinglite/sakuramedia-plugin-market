@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.6",
-  "name": "SakuraMedia SubtitleCat 中文字幕 v0.2.6",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T07:16:41Z",
+  "tag_name": "v0.2.7",
+  "name": "SakuraMedia SubtitleCat 中文字幕 v0.2.7",
+  "body": "## ✨ 体验优化\n- 插件已迁移至 SakuraMedia 开源插件仓库，改为纯 Python 源码形式公开分发，功能与配置保持不变，方便查阅源码与社区参与维护。\n",
+  "published_at": "2026-12-09T07:03:44Z",
   "assets": [
     {
-      "name": "sakuramedia_subtitlecat-0.2.6.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_subtitlecat-v0.2.6/sakuramedia_subtitlecat-0.2.6.zip",
-      "digest": "sha256:0a51226952548d164f828ec3c3ee9a2d243a59bb8dd4ad9c190eeda54501d1b4"
+      "name": "sakuramedia_subtitlecat-0.2.7.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_subtitlecat-v0.2.7/sakuramedia_subtitlecat-0.2.7.zip",
+      "digest": "sha256:207d85c6791231f7dd39d714312a2e69bcfad8d8a5df0774febc47965e8b4018"
     }
   ]
 }

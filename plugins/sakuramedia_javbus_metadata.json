@@ -3,18 +3,19 @@
   "display_name": "JavBus",
   "description": "按番号从 JavBus 提供影片元数据，并支持订阅演员影片列表同步。",
   "author": "SakuraMedia",
-  "repo": "tinypinglite/sakuramedia-plugin-market",
-  "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
   "categories": [
     "metadata"
   ],
   "official": true,
+  "source": "external",
   "latest": {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javbus_metadata-v0.3.1/sakuramedia_javbus_metadata-0.3.1.zip",
-    "sha256": "b0954e84af58eb7562cd3ee6b5b548d171d71ae1212d4b5526f0d2aa3e9d3bba",
-    "published_at": "2026-11-17T07:01:57Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.3.2/sakuramedia_javbus_metadata-0.3.2.zip",
+    "sha256": "530917e25da397761e915b42dd0186abe328ab02ea7d4dc8dc7fe257f875076f",
+    "published_at": "2026-12-09T07:03:46Z"
   },
   "display_name_i18n": {
     "zh-CN": "JavBus",
@@ -23,6 +24,5 @@
   "description_i18n": {
     "zh-CN": "按番号从 JavBus 提供影片元数据，并支持订阅演员影片列表同步。",
     "en": "Provides movie metadata from JavBus by movie number and supports subscribed-actor movie list sync."
-  },
-  "source": "market"
+  }
 }

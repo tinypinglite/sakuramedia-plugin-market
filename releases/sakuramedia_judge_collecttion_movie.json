@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.9",
-  "name": "按时长/番号特征/标签判定合集影片 v0.2.9",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T07:09:13Z",
+  "tag_name": "v0.2.10",
+  "name": "按时长/番号特征/标签判定合集影片 v0.2.10",
+  "body": "## ✨ 体验优化\n- 插件已迁移至 SakuraMedia 开源插件仓库，改为纯 Python 源码形式公开分发，功能与配置保持不变，方便查阅源码与社区参与维护。\n",
+  "published_at": "2026-12-09T07:03:40Z",
   "assets": [
     {
-      "name": "sakuramedia_judge_collecttion_movie-0.2.9.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_judge_collecttion_movie-v0.2.9/sakuramedia_judge_collecttion_movie-0.2.9.zip",
-      "digest": "sha256:2148b33ab612ca689e960934e935a2f477ad8b5aa049c10c550d4d19687ba009"
+      "name": "sakuramedia_judge_collecttion_movie-0.2.10.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_judge_collecttion_movie-v0.2.10/sakuramedia_judge_collecttion_movie-0.2.10.zip",
+      "digest": "sha256:653042d940d2a869bc461f44bd9874133300cbfbe49f83c3537a20ca452fab3d"
     }
   ]
 }

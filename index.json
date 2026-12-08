@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T03:47:36Z",
+  "updated_at": "2026-12-09T07:05:31Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -179,18 +179,19 @@
       "display_name": "JavBus",
       "description": "按番号从 JavBus 提供影片元数据，并支持订阅演员影片列表同步。",
       "author": "SakuraMedia",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "metadata"
       ],
       "official": true,
+      "source": "external",
       "latest": {
-        "version": "0.3.1",
+        "version": "0.3.2",
         "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javbus_metadata-v0.3.1/sakuramedia_javbus_metadata-0.3.1.zip",
-        "sha256": "b0954e84af58eb7562cd3ee6b5b548d171d71ae1212d4b5526f0d2aa3e9d3bba",
-        "published_at": "2026-11-17T07:01:57Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.3.2/sakuramedia_javbus_metadata-0.3.2.zip",
+        "sha256": "530917e25da397761e915b42dd0186abe328ab02ea7d4dc8dc7fe257f875076f",
+        "published_at": "2026-12-09T07:03:46Z"
       },
       "display_name_i18n": {
         "zh-CN": "JavBus",
@@ -199,8 +200,7 @@
       "description_i18n": {
         "zh-CN": "按番号从 JavBus 提供影片元数据，并支持订阅演员影片列表同步。",
         "en": "Provides movie metadata from JavBus by movie number and supports subscribed-actor movie list sync."
-      },
-      "source": "market"
+      }
     },
     {
       "plugin_id": "sakuramedia_javdb_comment",
@@ -291,18 +291,19 @@
       "display_name": "按时长/番号特征/标签判定合集影片",
       "description": "按影片时长和番号前缀自动标记合集影片，不覆盖 App 内的手动判定。",
       "author": "SakuraMedia",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "automation"
       ],
       "official": true,
+      "source": "external",
       "latest": {
-        "version": "0.2.9",
+        "version": "0.2.10",
         "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_judge_collecttion_movie-v0.2.9/sakuramedia_judge_collecttion_movie-0.2.9.zip",
-        "sha256": "2148b33ab612ca689e960934e935a2f477ad8b5aa049c10c550d4d19687ba009",
-        "published_at": "2026-11-17T07:09:13Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_judge_collecttion_movie-v0.2.10/sakuramedia_judge_collecttion_movie-0.2.10.zip",
+        "sha256": "653042d940d2a869bc461f44bd9874133300cbfbe49f83c3537a20ca452fab3d",
+        "published_at": "2026-12-09T07:03:40Z"
       },
       "display_name_i18n": {
         "zh-CN": "按时长/番号特征/标签判定合集影片",
@@ -311,8 +312,7 @@
       "description_i18n": {
         "zh-CN": "按影片时长和番号前缀自动标记合集影片，不覆盖 App 内的手动判定。",
         "en": "Automatically marks collection movies by duration and number prefix, without overriding manual decisions made in the app."
-      },
-      "source": "market"
+      }
     },
     {
       "plugin_id": "sakuramedia_local_provider",
@@ -375,20 +375,20 @@
       "display_name": "SakuraMedia 影片文案抓取与翻译",
       "description": "从 DMM 抓取影片的日文标题和简介，可选翻译成中文后写回影片标题与简介。",
       "author": "tinyping",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "metadata"
       ],
       "official": true,
+      "source": "external",
       "latest": {
-        "version": "0.0.6",
+        "version": "0.0.7",
         "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_movie_scrape_translate-v0.0.6/sakuramedia_movie_scrape_translate-0.0.6.zip",
-        "sha256": "3d7a6cac76fdcb85b4fb160bb59a8f0362d8e6e6c86c5fe31f863a240c01bdb4",
-        "published_at": "2026-12-05T14:54:16Z"
-      },
-      "source": "market"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_movie_scrape_translate-v0.0.7/sakuramedia_movie_scrape_translate-0.0.7.zip",
+        "sha256": "0415059dbf1ff8536093399d898e1e74e45428378b86e4c827dc9b300aaab45f",
+        "published_at": "2026-12-09T07:03:42Z"
+      }
     },
     {
       "plugin_id": "sakuramedia_new_more_movies",
@@ -423,20 +423,20 @@
       "display_name": "SakuraMedia SubtitleCat 中文字幕",
       "description": "为已有影片抓取 zh-CN 字幕，支持手动抓取单部影片和定时处理已订阅影片。",
       "author": "tinypinglite",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "subtitle"
       ],
       "official": true,
+      "source": "external",
       "latest": {
-        "version": "0.2.6",
+        "version": "0.2.7",
         "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_subtitlecat-v0.2.6/sakuramedia_subtitlecat-0.2.6.zip",
-        "sha256": "0a51226952548d164f828ec3c3ee9a2d243a59bb8dd4ad9c190eeda54501d1b4",
-        "published_at": "2026-11-17T07:16:41Z"
-      },
-      "source": "market"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_subtitlecat-v0.2.7/sakuramedia_subtitlecat-0.2.7.zip",
+        "sha256": "207d85c6791231f7dd39d714312a2e69bcfad8d8a5df0774febc47965e8b4018",
+        "published_at": "2026-12-09T07:03:44Z"
+      }
     },
     {
       "plugin_id": "sakuramedia_javranking",

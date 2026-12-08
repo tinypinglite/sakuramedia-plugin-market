@@ -3,18 +3,18 @@
   "display_name": "SakuraMedia 影片文案抓取与翻译",
   "description": "从 DMM 抓取影片的日文标题和简介，可选翻译成中文后写回影片标题与简介。",
   "author": "tinyping",
-  "repo": "tinypinglite/sakuramedia-plugin-market",
-  "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
   "categories": [
     "metadata"
   ],
   "official": true,
+  "source": "external",
   "latest": {
-    "version": "0.0.6",
+    "version": "0.0.7",
     "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_movie_scrape_translate-v0.0.6/sakuramedia_movie_scrape_translate-0.0.6.zip",
-    "sha256": "3d7a6cac76fdcb85b4fb160bb59a8f0362d8e6e6c86c5fe31f863a240c01bdb4",
-    "published_at": "2026-12-05T14:54:16Z"
-  },
-  "source": "market"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_movie_scrape_translate-v0.0.7/sakuramedia_movie_scrape_translate-0.0.7.zip",
+    "sha256": "0415059dbf1ff8536093399d898e1e74e45428378b86e4c827dc9b300aaab45f",
+    "published_at": "2026-12-09T07:03:42Z"
+  }
 }

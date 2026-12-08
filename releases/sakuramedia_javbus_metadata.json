@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.3.1",
-  "name": "JavBus v0.3.1",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T07:01:57Z",
+  "tag_name": "v0.3.2",
+  "name": "JavBus v0.3.2",
+  "body": "## ✨ 体验优化\n- 插件已迁移至 SakuraMedia 开源插件仓库，改为纯 Python 源码形式公开分发，功能与配置保持不变，方便查阅源码与社区参与维护。\n",
+  "published_at": "2026-12-09T07:03:46Z",
   "assets": [
     {
-      "name": "sakuramedia_javbus_metadata-0.3.1.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javbus_metadata-v0.3.1/sakuramedia_javbus_metadata-0.3.1.zip",
-      "digest": "sha256:b0954e84af58eb7562cd3ee6b5b548d171d71ae1212d4b5526f0d2aa3e9d3bba"
+      "name": "sakuramedia_javbus_metadata-0.3.2.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.3.2/sakuramedia_javbus_metadata-0.3.2.zip",
+      "digest": "sha256:530917e25da397761e915b42dd0186abe328ab02ea7d4dc8dc7fe257f875076f"
     }
   ]
 }
