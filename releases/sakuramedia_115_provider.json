@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.3.8",
-  "name": "115 网盘 v0.3.8",
-  "body": "## 🐛 问题修复\n\n- 修复 115 视频通道触发限速后，视频播放、多段合并播放以及封面提取、片段截取、文件校验和跨库迁移速度掉到几十 KB/s 导致无法正常播放或处理缓慢的问题。现在统一改用更稳定的原文件直链方式，避免受视频通道限速影响。\n\n## ⚡ 性能提升\n\n- 播放 115 视频（含多段合并播放）不再与后台批量任务一起排队等待。即使后台正在进行离线任务批量删除、空目录清理等高频操作，点击播放也能立即获取播放地址并快速起播，不再长时间卡住或超时失败。",
-  "published_at": "2026-12-03T15:08:59Z",
+  "tag_name": "v0.3.9",
+  "name": "115 网盘 v0.3.9",
+  "body": "## 🎉 新功能\n\n- 新增「导入成功后自动删除下载目录」插件设置（默认关闭），开启并重启后会自动清理已导入完成的 115 离线任务及对应任务目录，同时保留 SakuraMedia 下载记录。\n- 后台任务页新增「清理已导入下载目录」手动任务，未开启自动删除时也可以按需手动清理。",
+  "published_at": "2026-12-09T09:55:23Z",
   "assets": [
     {
-      "name": "sakuramedia_115_provider-0.3.8.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_115_provider-v0.3.8/sakuramedia_115_provider-0.3.8.zip",
-      "digest": "sha256:464ca3f7872bdea4ab1e0cfba782c5b7da4e2405438cf5f1a33052c4bb4d6d5e"
+      "name": "sakuramedia_115_provider-0.3.9.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_115_provider-v0.3.9/sakuramedia_115_provider-0.3.9.zip",
+      "digest": "sha256:df4deeb1b4352429892289679e28caf7f3382e769e54279b6589e004f793ccc1"
     }
   ]
 }
