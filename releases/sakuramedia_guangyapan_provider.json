@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.6",
-  "name": "光鸭云盘 v0.1.6",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T05:59:34Z",
+  "tag_name": "v0.1.7",
+  "name": "光鸭云盘 v0.1.7",
+  "body": "## 🎉 新功能\n\n- 新增「导入成功后自动删除下载目录」插件设置（默认关闭），开启并重启后会自动清理已导入完成的光鸭云添加任务，并永久删除对应任务目录，同时保留 SakuraMedia 下载记录。\n- 后台任务页新增「清理已导入下载目录」手动任务，未开启自动删除时也可以按需手动清理。\n\n## 🐛 问题修复\n\n- 修复超长标题下载任务可能共用同一个下载目录、互相影响的问题。\n- 修复部分非 BT（eD2k / HTTP）下载任务在本地记录缺失后无法手动删除的问题。",
+  "published_at": "2026-12-09T09:54:54Z",
   "assets": [
     {
-      "name": "sakuramedia_guangyapan_provider-0.1.6.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_guangyapan_provider-v0.1.6/sakuramedia_guangyapan_provider-0.1.6.zip",
-      "digest": "sha256:ce37f648a5b0dfa7a46c3e47d84d27b6fc90c903f19a462ab8103224ec2eb009"
+      "name": "sakuramedia_guangyapan_provider-0.1.7.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_guangyapan_provider-v0.1.7/sakuramedia_guangyapan_provider-0.1.7.zip",
+      "digest": "sha256:8135d4305209f22aa7f724b86172232de26f3b89456e48a62d81eae96619a4bd"
     }
   ]
 }
