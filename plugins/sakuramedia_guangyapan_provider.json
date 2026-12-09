@@ -3,18 +3,18 @@
   "display_name": "光鸭云盘",
   "description": "接入光鸭云盘，提供目录浏览、影片导入、302 直链或后端代理播放、缩略图、片段，以及磁力/种子云添加下载。",
   "author": "SakuraMedia",
-  "repo": "tinypinglite/sakuramedia-plugin-market",
-  "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
   "categories": [
     "storage"
   ],
   "official": true,
-  "source": "market",
+  "source": "external",
   "latest": {
-    "version": "0.1.7",
-    "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_guangyapan_provider-v0.1.7/sakuramedia_guangyapan_provider-0.1.7.zip",
-    "sha256": "8135d4305209f22aa7f724b86172232de26f3b89456e48a62d81eae96619a4bd",
-    "published_at": "2026-12-09T09:54:54Z"
+    "version": "0.1.8",
+    "host_api_version": 19,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.1.8/sakuramedia_guangyapan_provider-0.1.8.zip",
+    "sha256": "3488c907cddfad9ad51544169975d51abc2095f8dde32d4011f57d6602fb631b",
+    "published_at": "2026-12-10T10:57:39Z"
   }
 }

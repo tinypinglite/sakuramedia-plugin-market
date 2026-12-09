@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:50:06Z",
+  "updated_at": "2026-12-10T10:59:26Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
       "display_name": "115 网盘",
       "description": "接入 115 网盘，提供目录浏览、影片导入、115 离线下载、302/后端代理播放、缩略图和片段。",
       "author": "SakuraMedia",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "storage"
       ],
       "official": true,
-      "source": "market",
+      "source": "external",
       "latest": {
-        "version": "0.3.9",
-        "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_115_provider-v0.3.9/sakuramedia_115_provider-0.3.9.zip",
-        "sha256": "df4deeb1b4352429892289679e28caf7f3382e769e54279b6589e004f793ccc1",
-        "published_at": "2026-12-09T09:55:23Z"
+        "version": "0.3.10",
+        "host_api_version": 19,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.3.10/sakuramedia_115_provider-0.3.10.zip",
+        "sha256": "9d98b67214cb56d8e778ee2b5d1a044cc910e3198ea96f2e433fc4bbc7e1023a",
+        "published_at": "2026-12-10T10:57:37Z"
       }
     },
     {
@@ -159,19 +159,19 @@
       "display_name": "光鸭云盘",
       "description": "接入光鸭云盘，提供目录浏览、影片导入、302 直链或后端代理播放、缩略图、片段，以及磁力/种子云添加下载。",
       "author": "SakuraMedia",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "storage"
       ],
       "official": true,
-      "source": "market",
+      "source": "external",
       "latest": {
-        "version": "0.1.7",
-        "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_guangyapan_provider-v0.1.7/sakuramedia_guangyapan_provider-0.1.7.zip",
-        "sha256": "8135d4305209f22aa7f724b86172232de26f3b89456e48a62d81eae96619a4bd",
-        "published_at": "2026-12-09T09:54:54Z"
+        "version": "0.1.8",
+        "host_api_version": 19,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.1.8/sakuramedia_guangyapan_provider-0.1.8.zip",
+        "sha256": "3488c907cddfad9ad51544169975d51abc2095f8dde32d4011f57d6602fb631b",
+        "published_at": "2026-12-10T10:57:39Z"
       }
     },
     {

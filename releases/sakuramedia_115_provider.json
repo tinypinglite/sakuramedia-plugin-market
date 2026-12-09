@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.3.9",
-  "name": "115 网盘 v0.3.9",
-  "body": "## 🎉 新功能\n\n- 新增「导入成功后自动删除下载目录」插件设置（默认关闭），开启并重启后会自动清理已导入完成的 115 离线任务及对应任务目录，同时保留 SakuraMedia 下载记录。\n- 后台任务页新增「清理已导入下载目录」手动任务，未开启自动删除时也可以按需手动清理。",
-  "published_at": "2026-12-09T09:55:23Z",
+  "tag_name": "v0.3.10",
+  "name": "115 网盘 v0.3.10",
+  "body": "## 🎉 新功能\n- 支持检测并上报 115 离线下载配额状态与预计恢复时间，配合新版后端可在配额用尽后自动冷却并暂停自动追片，不再反复提交失败任务。\n- 插件源码已迁入开源插件仓库，便于公开审阅与社区协作。\n\n## ✨ 体验优化\n- 离线任务清理过程支持分段汇报进度，可在任务中心更清晰地看到清理进展。\n\n## ⚡ 性能提升\n- 定时清理任务会在入队前先做轻量检查，没有待清理内容时不再空跑。\n\n## ⚠️ 兼容性变化\n- 需要后端升级至 v0.17.2-beta.1 及以上版本才能加载使用（升级了插件接口版本以支持配额感知）。\n",
+  "published_at": "2026-12-10T10:57:37Z",
   "assets": [
     {
-      "name": "sakuramedia_115_provider-0.3.9.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_115_provider-v0.3.9/sakuramedia_115_provider-0.3.9.zip",
-      "digest": "sha256:df4deeb1b4352429892289679e28caf7f3382e769e54279b6589e004f793ccc1"
+      "name": "sakuramedia_115_provider-0.3.10.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.3.10/sakuramedia_115_provider-0.3.10.zip",
+      "digest": "sha256:9d98b67214cb56d8e778ee2b5d1a044cc910e3198ea96f2e433fc4bbc7e1023a"
     }
   ]
 }
