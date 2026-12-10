@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:49:26Z",
+  "updated_at": "2026-12-10T10:50:06Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -34,11 +34,11 @@
       ],
       "official": true,
       "latest": {
-        "version": "0.2.2",
+        "version": "0.2.3",
         "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_actor_metadata-v0.2.2/sakuramedia_actor_metadata-0.2.2.zip",
-        "sha256": "63afeb2d1143dc3c4134a6ede6d0937ec920acdba63792bbfde99b0e85c2d4ca",
-        "published_at": "2026-11-30T09:02:58Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_actor_metadata-v0.2.3/sakuramedia_actor_metadata-0.2.3.zip",
+        "sha256": "e4177a24a25fb24966442248a5c69ca48322e7400e765d00448032cc1424cea8",
+        "published_at": "2026-12-10T10:50:05Z"
       },
       "source": "market"
     },
