@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.20",
-  "name": "本地存储与 qBittorrent v0.2.20",
-  "body": "## ✨ 体验优化\n- 优化多部影片同时或连续使用合并播放时的加载速度，避免某一部影片读取较慢时拖慢其他影片的播放。\n- 合并播放遇到不支持的片段或异常提示时，会跟随界面当前语言（中文/英文）给出更明确的原因说明。\n- 优化缩略图生成速度，不再被系统后台过分降速。\n- 当配置的本地媒体目录暂时未挂载或不可用时，插件不会再擅自新建空目录，避免把文件误存到本地系统盘。\n- 长期使用后会自动清理过期的导入记录，减少磁盘空间占用。\n\n## 🐛 问题修复\n- 修复合并总大小超过 4GB 或总时长较长的分段视频时，无法合并播放或时长显示异常的问题。\n- 修复部分结构较特殊的分段视频在合并播放时出现画面异常、拖动进度异常或无法播放的问题。\n- 修复部分片源（如部分直播/录屏格式视频）生成缩略图或截取片段时，画面时间点偏移的问题。\n- 修复媒体库巡检时遇到个别无法读取的文件会直接中断的问题，现在会跳过异常文件继续扫描。\n- 修复 qBittorrent 处于“强制下载”状态的任务未被识别为下载中的问题。\n- 修复上传损坏的种子文件时直接报错却没有明确提示的问题。\n- 修复删除部分本地下载任务记录时可能误删导入目录下无关文件夹的问题，以及并发拉黑失效种子时的偶发错误。\n\n## ⚠️ 兼容性变化\n- 同时兼容新版（v0.16.4 及以上）与旧版后端，升级先后顺序不受影响。\n",
-  "published_at": "2026-11-29T13:13:45Z",
+  "tag_name": "v0.2.21",
+  "name": "本地存储与 qBittorrent v0.2.21",
+  "body": "## ⚡ 性能提升\n- 导入本地媒体文件并在完成后删除源文件时，优先在同一磁盘内直接建立硬链接，减少整文件拷贝带来的磁盘读写与耗时。\n- 生成本地视频缩略图时直接写入目标文件，省去多余的临时文件重命名开销。\n",
+  "published_at": "2026-12-10T10:47:30Z",
   "assets": [
     {
-      "name": "sakuramedia_local_provider-0.2.20.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.2.20/sakuramedia_local_provider-0.2.20.zip",
-      "digest": "sha256:227e473d594b5d7ea63ee2efadcd797ce43635534752f248e63cf00669d230df"
+      "name": "sakuramedia_local_provider-0.2.21.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.2.21/sakuramedia_local_provider-0.2.21.zip",
+      "digest": "sha256:124d21fd6941df1ab783c7426cb19b861793ee5f74e285733d85347fb4e08f2c"
     }
   ]
 }
