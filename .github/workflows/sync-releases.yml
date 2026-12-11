@@ -3,9 +3,9 @@ name: Sync plugin releases
 on:
   schedule:
     # 轻量同步：只跟 source=external（公开源码仓）的 Releases，不重新下载市场仓资产
-    - cron: '*/30 * * * *'
+    - cron: '13,43 * * * *'
     # 全量校验：含 source=market 插件包的 sha256 复核
-    - cron: '0 2 * * *'
+    - cron: '22 2 * * *'
   push:
     branches: [main]
     paths:
@@ -32,7 +32,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           args=""
-          if [ "${{ github.event.schedule }}" = "*/30 * * * *" ]; then
+          if [ "${{ github.event.schedule }}" = "13,43 * * * *" ]; then
             args="--source external"
           fi
           python3 scripts/build_index.py $args
