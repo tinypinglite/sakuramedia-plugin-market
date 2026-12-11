@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T02:28:56Z",
+  "updated_at": "2026-12-14T02:30:08Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -47,18 +47,18 @@
       "display_name": "AVMOO",
       "description": "按番号从 AVMOO 提供影片元数据，并支持订阅演员影片列表同步。",
       "author": "tinypinglite",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "metadata"
       ],
       "official": true,
       "latest": {
-        "version": "0.2.2",
-        "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_avmoo_metadata-v0.2.2/sakuramedia_avmoo_metadata-0.2.2.zip",
-        "sha256": "e7c415c02779e6d23d49c8f7a309724e227af6879171cc629604c30b8c775776",
-        "published_at": "2026-12-13T01:20:06Z"
+        "version": "0.3.0",
+        "host_api_version": 20,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_avmoo_metadata-v0.3.0/sakuramedia_avmoo_metadata-0.3.0.zip",
+        "sha256": "1614c1f6218ab8a4e5a2d6862aab75866763c084e7f43e0efda697d412ad41e1",
+        "published_at": "2026-12-14T02:26:40Z"
       },
       "display_name_i18n": {
         "zh-CN": "AVMOO",
@@ -68,25 +68,25 @@
         "zh-CN": "按番号从 AVMOO 提供影片元数据，并支持订阅演员影片列表同步。",
         "en": "Provides movie metadata from AVMOO by movie number and supports subscribed-actor movie list sync."
       },
-      "source": "market"
+      "source": "external"
     },
     {
       "plugin_id": "sakuramedia_dmm_metadata",
       "display_name": "DMM / FANZA",
       "description": "按番号从 DMM / FANZA 提供影片元数据。",
       "author": "SakuraMedia",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "metadata"
       ],
       "official": true,
       "latest": {
-        "version": "0.1.2",
-        "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_dmm_metadata-v0.1.2/sakuramedia_dmm_metadata-0.1.2.zip",
-        "sha256": "aa9b68d49c5c176af165a554fa00f542c83c9de4f9f3a64f430ed6409759ae20",
-        "published_at": "2026-11-17T06:57:35Z"
+        "version": "0.2.0",
+        "host_api_version": 20,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_dmm_metadata-v0.2.0/sakuramedia_dmm_metadata-0.2.0.zip",
+        "sha256": "d8407fc883e6e3cc3e4b0468a223b3c3a895ef61981393763d49d63317b5146d",
+        "published_at": "2026-12-14T02:26:42Z"
       },
       "display_name_i18n": {
         "zh-CN": "DMM / FANZA",
@@ -96,25 +96,25 @@
         "zh-CN": "按番号从 DMM / FANZA 提供影片元数据。",
         "en": "Provides movie metadata from DMM / FANZA by movie number."
       },
-      "source": "market"
+      "source": "external"
     },
     {
       "plugin_id": "sakuramedia_fc2_metadata",
       "display_name": "FC2",
       "description": "按商品号从 FC2 官方商品页提供影片元数据。",
       "author": "SakuraMedia",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "metadata"
       ],
       "official": true,
       "latest": {
-        "version": "0.1.1",
-        "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_fc2_metadata-v0.1.1/sakuramedia_fc2_metadata-0.1.1.zip",
-        "sha256": "487a7fe7a1718d5657244b3c21f14943fabbd346caf533a049cccf19f9e0e456",
-        "published_at": "2026-11-17T06:58:05Z"
+        "version": "0.2.0",
+        "host_api_version": 20,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2_metadata-v0.2.0/sakuramedia_fc2_metadata-0.2.0.zip",
+        "sha256": "24eabd9b51023deb5cbb346b9eba70f506ca4ef77ebf2dda9dcfa9c825820f4b",
+        "published_at": "2026-12-14T02:26:44Z"
       },
       "display_name_i18n": {
         "zh-CN": "FC2",
@@ -124,25 +124,25 @@
         "zh-CN": "按商品号从 FC2 官方商品页提供影片元数据。",
         "en": "Provides movie metadata from FC2 official product pages by product number."
       },
-      "source": "market"
+      "source": "external"
     },
     {
       "plugin_id": "sakuramedia_fc2cmadb_metadata",
       "display_name": "FC2CMADB",
       "description": "按商品号从 FC2CMADB 镜像提供影片元数据。",
       "author": "SakuraMedia",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "metadata"
       ],
       "official": true,
       "latest": {
-        "version": "0.1.1",
-        "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_fc2cmadb_metadata-v0.1.1/sakuramedia_fc2cmadb_metadata-0.1.1.zip",
-        "sha256": "0d52d25556b8f899fe8c0e6478409f9171b1ac6826375b29809aae7b3538621c",
-        "published_at": "2026-11-17T07:01:10Z"
+        "version": "0.2.0",
+        "host_api_version": 20,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2cmadb_metadata-v0.2.0/sakuramedia_fc2cmadb_metadata-0.2.0.zip",
+        "sha256": "cdb1f19573ff49e96539556e8d8d4b50167de82576fe7eb8e714b48806619149",
+        "published_at": "2026-12-14T02:26:46Z"
       },
       "display_name_i18n": {
         "zh-CN": "FC2CMADB",
@@ -152,7 +152,35 @@
         "zh-CN": "按商品号从 FC2CMADB 镜像提供影片元数据。",
         "en": "Provides movie metadata from the FC2CMADB mirror by product number."
       },
-      "source": "market"
+      "source": "external"
+    },
+    {
+      "plugin_id": "sakuramedia_fc2db_metadata",
+      "display_name": "FC2DB",
+      "description": "按商品号从 FC2DB 提供 FC2 影片元数据（含女优、卖家与标签）。",
+      "author": "SakuraMedia",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
+      "categories": [
+        "metadata"
+      ],
+      "official": true,
+      "source": "external",
+      "display_name_i18n": {
+        "zh-CN": "FC2DB",
+        "en": "FC2DB"
+      },
+      "description_i18n": {
+        "zh-CN": "按商品号从 FC2DB 提供 FC2 影片元数据（含女优、卖家与标签）。",
+        "en": "Provides FC2 movie metadata from FC2DB by product number, including actors, seller, and tags."
+      },
+      "latest": {
+        "version": "0.1.0",
+        "host_api_version": 20,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2db_metadata-v0.1.0/sakuramedia_fc2db_metadata-0.1.0.zip",
+        "sha256": "04e8998885354a3dc80adc7f1136f153df8ac913e90c245e72491523f751b480",
+        "published_at": "2026-12-14T02:26:53Z"
+      }
     },
     {
       "plugin_id": "sakuramedia_guangyapan_provider",
@@ -172,6 +200,34 @@
         "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.0/sakuramedia_guangyapan_provider-0.2.0.zip",
         "sha256": "ae1131872d3c9273257e76ddd812d968ee6c0ccc817777f1910129c30cdedbcf",
         "published_at": "2026-12-14T02:26:36Z"
+      }
+    },
+    {
+      "plugin_id": "sakuramedia_jav321_metadata",
+      "display_name": "JAV321",
+      "description": "按番号从 JAV321 提供影片元数据（支持 DMM、MGS 素人与部分无码作品，含剧照与老片简介）。",
+      "author": "SakuraMedia",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
+      "categories": [
+        "metadata"
+      ],
+      "official": true,
+      "source": "external",
+      "display_name_i18n": {
+        "zh-CN": "JAV321",
+        "en": "JAV321"
+      },
+      "description_i18n": {
+        "zh-CN": "按番号从 JAV321 提供影片元数据（支持 DMM、MGS 素人与部分无码作品，含剧照与老片简介）。",
+        "en": "Provides movie metadata from JAV321 by movie number, covering DMM, MGS amateur, and selected uncensored titles with plot images."
+      },
+      "latest": {
+        "version": "0.1.0",
+        "host_api_version": 20,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_jav321_metadata-v0.1.0/sakuramedia_jav321_metadata-0.1.0.zip",
+        "sha256": "5729604b0b003b28781af9ece0b6761ad83915ac772240860ab90ef492e808f9",
+        "published_at": "2026-12-14T02:26:51Z"
       }
     },
     {
@@ -263,18 +319,18 @@
       "display_name": "JavLibrary",
       "description": "按番号从 JavLibrary 提供影片元数据、互动数与评论。",
       "author": "tinypinglite",
-      "repo": "tinypinglite/sakuramedia-plugin-market",
-      "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
       "categories": [
         "metadata"
       ],
       "official": true,
       "latest": {
-        "version": "0.1.1",
-        "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javlibrary_metadata-v0.1.1/sakuramedia_javlibrary_metadata-0.1.1.zip",
-        "sha256": "cb3275bff8324a822d5179dbebfb8225f0d617fb0e130e1725a4a8fe70bbed8d",
-        "published_at": "2026-11-17T07:09:43Z"
+        "version": "0.2.0",
+        "host_api_version": 20,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javlibrary_metadata-v0.2.0/sakuramedia_javlibrary_metadata-0.2.0.zip",
+        "sha256": "c77e2efc07e83cd62f2eb7a03fb6bebbd923a92c4d1724bea606c46a9148929d",
+        "published_at": "2026-12-14T02:26:48Z"
       },
       "display_name_i18n": {
         "zh-CN": "JavLibrary",
@@ -284,7 +340,7 @@
         "zh-CN": "按番号从 JavLibrary 提供影片元数据、互动数与评论。",
         "en": "Provides movie metadata, interaction stats and reviews from JavLibrary by movie number."
       },
-      "source": "market"
+      "source": "external"
     },
     {
       "plugin_id": "sakuramedia_judge_collecttion_movie",
@@ -416,6 +472,34 @@
         "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_new_more_movies-v0.0.1/sakuramedia_new_more_movies-0.0.1.zip",
         "sha256": "ead385b96e1c887172347f63a531bbd642b59e62d0e3a10378d00d54902deb41",
         "published_at": "2026-12-03T02:53:34Z"
+      }
+    },
+    {
+      "plugin_id": "sakuramedia_r18dev_metadata",
+      "display_name": "R18.dev",
+      "description": "基于 R18.dev 每周离线精简数据集提供本地毫秒级影片元数据查询与订阅演员影片列表同步（含 DMM/FANZA 历史归档与日英双语，支持定时同步）。",
+      "author": "SakuraMedia",
+      "repo": "tinypinglite/sakuramedia-open-plugins",
+      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
+      "categories": [
+        "metadata"
+      ],
+      "official": true,
+      "source": "external",
+      "display_name_i18n": {
+        "zh-CN": "R18.dev",
+        "en": "R18.dev"
+      },
+      "description_i18n": {
+        "zh-CN": "基于 R18.dev 每周离线精简数据集提供本地毫秒级影片元数据查询与订阅演员影片列表同步（含 DMM/FANZA 历史归档与日英双语，支持定时同步）。",
+        "en": "Provides fast local movie metadata lookup and subscribed-actor movie list sync from R18.dev weekly offline snapshots with bilingual Japanese/English fields and scheduled dataset sync."
+      },
+      "latest": {
+        "version": "0.1.0",
+        "host_api_version": 20,
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_r18dev_metadata-v0.1.0/sakuramedia_r18dev_metadata-0.1.0.zip",
+        "sha256": "b17cff0f4110d2583e42de9e83d8983c65bbdc56167fea182067580125a1426f",
+        "published_at": "2026-12-14T02:26:50Z"
       }
     },
     {

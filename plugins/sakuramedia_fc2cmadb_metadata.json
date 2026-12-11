@@ -3,18 +3,18 @@
   "display_name": "FC2CMADB",
   "description": "按商品号从 FC2CMADB 镜像提供影片元数据。",
   "author": "SakuraMedia",
-  "repo": "tinypinglite/sakuramedia-plugin-market",
-  "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
   "categories": [
     "metadata"
   ],
   "official": true,
   "latest": {
-    "version": "0.1.1",
-    "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_fc2cmadb_metadata-v0.1.1/sakuramedia_fc2cmadb_metadata-0.1.1.zip",
-    "sha256": "0d52d25556b8f899fe8c0e6478409f9171b1ac6826375b29809aae7b3538621c",
-    "published_at": "2026-11-17T07:01:10Z"
+    "version": "0.2.0",
+    "host_api_version": 20,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2cmadb_metadata-v0.2.0/sakuramedia_fc2cmadb_metadata-0.2.0.zip",
+    "sha256": "cdb1f19573ff49e96539556e8d8d4b50167de82576fe7eb8e714b48806619149",
+    "published_at": "2026-12-14T02:26:46Z"
   },
   "display_name_i18n": {
     "zh-CN": "FC2CMADB",
@@ -24,5 +24,5 @@
     "zh-CN": "按商品号从 FC2CMADB 镜像提供影片元数据。",
     "en": "Provides movie metadata from the FC2CMADB mirror by product number."
   },
-  "source": "market"
+  "source": "external"
 }

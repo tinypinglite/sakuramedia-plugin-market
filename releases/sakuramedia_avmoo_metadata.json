@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.2",
-  "name": "AVMOO v0.2.2",
-  "body": "## 🐛 问题修复\n- 修复了 AVMOO 偶尔返回「暂无图片」占位图时，被当成真实封面保存下来的问题。现在会自动识别并跳过占位图。",
-  "published_at": "2026-12-13T01:20:06Z",
+  "tag_name": "v0.3.0",
+  "name": "AVMOO v0.3.0",
+  "body": "## ✨ 体验优化\n- **适配多源并行刮削与常规番号自动分流**：刮削时会先快速返回文字资料，再按需下载最终选用的封面与剧照，减少无效请求与重复下载，多源协作更高效。\n\n## 🐛 问题修复\n- **修复部分老片剧照缺失问题**：遇到部分老片剧照因图床路径格式差异落到占位图或加载失败时，会自动回退尝试可用的短路径剧照。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n- 本插件源码已公开并迁移至开源插件仓库维护，插件市场会自动同步更新，日常安装与升级方式不变。\n",
+  "published_at": "2026-12-14T02:26:40Z",
   "assets": [
     {
-      "name": "sakuramedia_avmoo_metadata-0.2.2.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_avmoo_metadata-v0.2.2/sakuramedia_avmoo_metadata-0.2.2.zip",
-      "digest": "sha256:e7c415c02779e6d23d49c8f7a309724e227af6879171cc629604c30b8c775776"
+      "name": "sakuramedia_avmoo_metadata-0.3.0.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_avmoo_metadata-v0.3.0/sakuramedia_avmoo_metadata-0.3.0.zip",
+      "digest": "sha256:1614c1f6218ab8a4e5a2d6862aab75866763c084e7f43e0efda697d412ad41e1"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "plugin_id": "sakuramedia_fc2db_metadata",
+  "display_name": "FC2DB",
+  "description": "按商品号从 FC2DB 提供 FC2 影片元数据（含女优、卖家与标签）。",
+  "author": "SakuraMedia",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
+  "categories": [
+    "metadata"
+  ],
+  "official": true,
+  "source": "external",
+  "display_name_i18n": {
+    "zh-CN": "FC2DB",
+    "en": "FC2DB"
+  },
+  "description_i18n": {
+    "zh-CN": "按商品号从 FC2DB 提供 FC2 影片元数据（含女优、卖家与标签）。",
+    "en": "Provides FC2 movie metadata from FC2DB by product number, including actors, seller, and tags."
+  },
+  "latest": {
+    "version": "0.1.0",
+    "host_api_version": 20,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2db_metadata-v0.1.0/sakuramedia_fc2db_metadata-0.1.0.zip",
+    "sha256": "04e8998885354a3dc80adc7f1136f153df8ac913e90c245e72491523f751b480",
+    "published_at": "2026-12-14T02:26:53Z"
+  }
+}

@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.2",
-  "name": "DMM / FANZA v0.1.2",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T06:57:35Z",
+  "tag_name": "v0.2.0",
+  "name": "DMM / FANZA v0.2.0",
+  "body": "## ✨ 体验优化\n- **适配多源并行刮削与常规番号自动分流**：刮削时会先快速返回文字资料，再按需下载最终选用的封面与剧照，多源协作更高效。\n- **剧照画质提升**：优先获取更高清的剧照大图地址。\n\n## 🐛 问题修复\n- 修复部分素人作品以及带数字前缀的番号无法正确命中详情页的问题。\n- 部分作品缺少发行日期时，自动回退使用上架日期，减少元数据缺失。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n- 本插件源码已公开并迁移至开源插件仓库维护，插件市场会自动同步更新，日常安装与升级方式不变。\n",
+  "published_at": "2026-12-14T02:26:42Z",
   "assets": [
     {
-      "name": "sakuramedia_dmm_metadata-0.1.2.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_dmm_metadata-v0.1.2/sakuramedia_dmm_metadata-0.1.2.zip",
-      "digest": "sha256:aa9b68d49c5c176af165a554fa00f542c83c9de4f9f3a64f430ed6409759ae20"
+      "name": "sakuramedia_dmm_metadata-0.2.0.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_dmm_metadata-v0.2.0/sakuramedia_dmm_metadata-0.2.0.zip",
+      "digest": "sha256:d8407fc883e6e3cc3e4b0468a223b3c3a895ef61981393763d49d63317b5146d"
     }
   ]
 }

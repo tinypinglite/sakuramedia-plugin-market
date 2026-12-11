@@ -3,18 +3,18 @@
   "display_name": "DMM / FANZA",
   "description": "按番号从 DMM / FANZA 提供影片元数据。",
   "author": "SakuraMedia",
-  "repo": "tinypinglite/sakuramedia-plugin-market",
-  "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
   "categories": [
     "metadata"
   ],
   "official": true,
   "latest": {
-    "version": "0.1.2",
-    "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_dmm_metadata-v0.1.2/sakuramedia_dmm_metadata-0.1.2.zip",
-    "sha256": "aa9b68d49c5c176af165a554fa00f542c83c9de4f9f3a64f430ed6409759ae20",
-    "published_at": "2026-11-17T06:57:35Z"
+    "version": "0.2.0",
+    "host_api_version": 20,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_dmm_metadata-v0.2.0/sakuramedia_dmm_metadata-0.2.0.zip",
+    "sha256": "d8407fc883e6e3cc3e4b0468a223b3c3a895ef61981393763d49d63317b5146d",
+    "published_at": "2026-12-14T02:26:42Z"
   },
   "display_name_i18n": {
     "zh-CN": "DMM / FANZA",
@@ -24,5 +24,5 @@
     "zh-CN": "按番号从 DMM / FANZA 提供影片元数据。",
     "en": "Provides movie metadata from DMM / FANZA by movie number."
   },
-  "source": "market"
+  "source": "external"
 }

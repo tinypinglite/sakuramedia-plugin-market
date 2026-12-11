@@ -1,0 +1,28 @@
+{
+  "plugin_id": "sakuramedia_r18dev_metadata",
+  "display_name": "R18.dev",
+  "description": "基于 R18.dev 每周离线精简数据集提供本地毫秒级影片元数据查询与订阅演员影片列表同步（含 DMM/FANZA 历史归档与日英双语，支持定时同步）。",
+  "author": "SakuraMedia",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
+  "categories": [
+    "metadata"
+  ],
+  "official": true,
+  "source": "external",
+  "display_name_i18n": {
+    "zh-CN": "R18.dev",
+    "en": "R18.dev"
+  },
+  "description_i18n": {
+    "zh-CN": "基于 R18.dev 每周离线精简数据集提供本地毫秒级影片元数据查询与订阅演员影片列表同步（含 DMM/FANZA 历史归档与日英双语，支持定时同步）。",
+    "en": "Provides fast local movie metadata lookup and subscribed-actor movie list sync from R18.dev weekly offline snapshots with bilingual Japanese/English fields and scheduled dataset sync."
+  },
+  "latest": {
+    "version": "0.1.0",
+    "host_api_version": 20,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_r18dev_metadata-v0.1.0/sakuramedia_r18dev_metadata-0.1.0.zip",
+    "sha256": "b17cff0f4110d2583e42de9e83d8983c65bbdc56167fea182067580125a1426f",
+    "published_at": "2026-12-14T02:26:50Z"
+  }
+}

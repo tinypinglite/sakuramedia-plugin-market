@@ -3,18 +3,18 @@
   "display_name": "AVMOO",
   "description": "按番号从 AVMOO 提供影片元数据，并支持订阅演员影片列表同步。",
   "author": "tinypinglite",
-  "repo": "tinypinglite/sakuramedia-plugin-market",
-  "homepage": "https://tinypinglite.github.io/sakuramedia-plugin-market/",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
   "categories": [
     "metadata"
   ],
   "official": true,
   "latest": {
-    "version": "0.2.2",
-    "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_avmoo_metadata-v0.2.2/sakuramedia_avmoo_metadata-0.2.2.zip",
-    "sha256": "e7c415c02779e6d23d49c8f7a309724e227af6879171cc629604c30b8c775776",
-    "published_at": "2026-12-13T01:20:06Z"
+    "version": "0.3.0",
+    "host_api_version": 20,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_avmoo_metadata-v0.3.0/sakuramedia_avmoo_metadata-0.3.0.zip",
+    "sha256": "1614c1f6218ab8a4e5a2d6862aab75866763c084e7f43e0efda697d412ad41e1",
+    "published_at": "2026-12-14T02:26:40Z"
   },
   "display_name_i18n": {
     "zh-CN": "AVMOO",
@@ -24,5 +24,5 @@
     "zh-CN": "按番号从 AVMOO 提供影片元数据，并支持订阅演员影片列表同步。",
     "en": "Provides movie metadata from AVMOO by movie number and supports subscribed-actor movie list sync."
   },
-  "source": "market"
+  "source": "external"
 }

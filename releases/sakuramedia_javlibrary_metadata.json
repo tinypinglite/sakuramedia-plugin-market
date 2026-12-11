@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.1",
-  "name": "JavLibrary v0.1.1",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T07:09:43Z",
+  "tag_name": "v0.2.0",
+  "name": "JavLibrary v0.2.0",
+  "body": "## ✨ 体验优化\n- **适配多源并行刮削与常规番号自动分流**：先快速返回文字资料，再按需下载封面与剧照，并避免对非标准番号发起无效请求。\n- 当抓取到的页面结构异常时，会直接给出明确错误提示，不再静默跳过。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n- 本插件源码已公开并迁移至开源插件仓库维护，插件市场会自动同步更新，日常安装与升级方式不变。\n",
+  "published_at": "2026-12-14T02:26:48Z",
   "assets": [
     {
-      "name": "sakuramedia_javlibrary_metadata-0.1.1.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javlibrary_metadata-v0.1.1/sakuramedia_javlibrary_metadata-0.1.1.zip",
-      "digest": "sha256:cb3275bff8324a822d5179dbebfb8225f0d617fb0e130e1725a4a8fe70bbed8d"
+      "name": "sakuramedia_javlibrary_metadata-0.2.0.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javlibrary_metadata-v0.2.0/sakuramedia_javlibrary_metadata-0.2.0.zip",
+      "digest": "sha256:c77e2efc07e83cd62f2eb7a03fb6bebbd923a92c4d1724bea606c46a9148929d"
     }
   ]
 }

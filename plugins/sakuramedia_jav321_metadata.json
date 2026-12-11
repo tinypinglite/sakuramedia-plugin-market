@@ -1,0 +1,28 @@
+{
+  "plugin_id": "sakuramedia_jav321_metadata",
+  "display_name": "JAV321",
+  "description": "按番号从 JAV321 提供影片元数据（支持 DMM、MGS 素人与部分无码作品，含剧照与老片简介）。",
+  "author": "SakuraMedia",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
+  "categories": [
+    "metadata"
+  ],
+  "official": true,
+  "source": "external",
+  "display_name_i18n": {
+    "zh-CN": "JAV321",
+    "en": "JAV321"
+  },
+  "description_i18n": {
+    "zh-CN": "按番号从 JAV321 提供影片元数据（支持 DMM、MGS 素人与部分无码作品，含剧照与老片简介）。",
+    "en": "Provides movie metadata from JAV321 by movie number, covering DMM, MGS amateur, and selected uncensored titles with plot images."
+  },
+  "latest": {
+    "version": "0.1.0",
+    "host_api_version": 20,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_jav321_metadata-v0.1.0/sakuramedia_jav321_metadata-0.1.0.zip",
+    "sha256": "5729604b0b003b28781af9ece0b6761ad83915ac772240860ab90ef492e808f9",
+    "published_at": "2026-12-14T02:26:51Z"
+  }
+}
