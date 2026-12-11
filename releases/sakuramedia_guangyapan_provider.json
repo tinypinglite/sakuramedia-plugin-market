@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.8",
-  "name": "光鸭云盘 v0.1.8",
-  "body": "## 🎉 新功能\n- 支持识别光鸭云盘离线配额用尽状态并上报冷却恢复时间，配合新版后端可自动进入冷却并暂停自动追片，避免反复触发配额报错。\n- 插件源码已迁入开源插件仓库，便于公开审阅与社区协作。\n\n## ✨ 体验优化\n- 离线任务清理过程支持分段汇报进度，便于在任务中心跟踪处理进展。\n\n## ⚡ 性能提升\n- 定时清理任务会在入队前先做轻量检查，没有待清理内容时不再空跑。\n\n## ⚠️ 兼容性变化\n- 需要后端升级至 v0.17.2-beta.1 及以上版本才能加载使用（升级了插件接口版本以支持配额感知）。\n",
-  "published_at": "2026-12-10T10:57:39Z",
+  "tag_name": "v0.1.9",
+  "name": "光鸭云盘 v0.1.9",
+  "body": "## ✨ 体验优化\n- 提交磁力链和种子离线下载时，自动排除种子中夹带的广告和推广垃圾文件，只下载有效内容，减少云盘空间浪费与目录杂乱。\n- 离线任务提交失败时，自动清理本次新建的空白任务目录，不再在下载目录下残留无用空文件夹。\n\n## 🐛 问题修复\n- 修复了光鸭拒绝违规资源时被误判为「服务暂不可用」的问题，现在会明确反馈为资源被拒绝，避免自动下载任务误中断或反复重试同一条违规资源。\n- 修复了种子中夹带 0 字节文本或广告文件时，已完成下载的影片被长期误判为未就绪、无法触发自动入库的问题。\n",
+  "published_at": "2026-12-11T09:22:54Z",
   "assets": [
     {
-      "name": "sakuramedia_guangyapan_provider-0.1.8.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.1.8/sakuramedia_guangyapan_provider-0.1.8.zip",
-      "digest": "sha256:3488c907cddfad9ad51544169975d51abc2095f8dde32d4011f57d6602fb631b"
+      "name": "sakuramedia_guangyapan_provider-0.1.9.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.1.9/sakuramedia_guangyapan_provider-0.1.9.zip",
+      "digest": "sha256:4818b441c7cf9892d981b4081425f85b0b4c88fcf406318621845328acd15e43"
     }
   ]
 }
