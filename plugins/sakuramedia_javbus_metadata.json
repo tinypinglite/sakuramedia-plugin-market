@@ -11,11 +11,11 @@
   "official": true,
   "source": "external",
   "latest": {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.3.2/sakuramedia_javbus_metadata-0.3.2.zip",
-    "sha256": "530917e25da397761e915b42dd0186abe328ab02ea7d4dc8dc7fe257f875076f",
-    "published_at": "2026-12-09T07:03:46Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.3.3/sakuramedia_javbus_metadata-0.3.3.zip",
+    "sha256": "72cd3d8e561d74cb5a4a3de84fab24d4da1006a4ed3d72511bde2687d66a975e",
+    "published_at": "2026-12-12T11:40:15Z"
   },
   "display_name_i18n": {
     "zh-CN": "JavBus",
