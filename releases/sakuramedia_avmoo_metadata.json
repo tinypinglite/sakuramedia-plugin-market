@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.1",
-  "name": "AVMOO v0.2.1",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T06:53:56Z",
+  "tag_name": "v0.2.2",
+  "name": "AVMOO v0.2.2",
+  "body": "## 🐛 问题修复\n- 修复了 AVMOO 偶尔返回「暂无图片」占位图时，被当成真实封面保存下来的问题。现在会自动识别并跳过占位图。",
+  "published_at": "2026-12-13T01:20:06Z",
   "assets": [
     {
-      "name": "sakuramedia_avmoo_metadata-0.2.1.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_avmoo_metadata-v0.2.1/sakuramedia_avmoo_metadata-0.2.1.zip",
-      "digest": "sha256:ea12e118ef51d1d2d7754062f016d71e965c6b47f07387fff955cf8be07f5373"
+      "name": "sakuramedia_avmoo_metadata-0.2.2.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_avmoo_metadata-v0.2.2/sakuramedia_avmoo_metadata-0.2.2.zip",
+      "digest": "sha256:e7c415c02779e6d23d49c8f7a309724e227af6879171cc629604c30b8c775776"
     }
   ]
 }
