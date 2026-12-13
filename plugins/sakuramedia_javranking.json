@@ -1,7 +1,7 @@
 {
   "plugin_id": "sakuramedia_javranking",
   "display_name": "JavRanking 影片排行榜",
-  "description": "同步 JavRanking 的四个榜单，支持一次手动同步或每周定时更新。",
+  "description": "同步 JavRanking 的七个榜单，支持手动同步与每日定时更新。",
   "author": "InkiChang",
   "repo": "InkiChang/sakuramedia_javranking",
   "homepage": "https://github.com/InkiChang/sakuramedia_javranking",
@@ -10,18 +10,18 @@
   ],
   "official": false,
   "latest": {
-    "version": "1.3.2",
+    "version": "2.0.0",
     "host_api_version": 18,
-    "download_url": "https://github.com/InkiChang/sakuramedia_javranking/releases/download/v1.3.2/sakuramedia_javranking-1.3.2.zip",
-    "sha256": "25a2789b3fdc07c54976638e579ee7dc982ccdd5972f17b06f0647f0c8a1dd68",
-    "published_at": "2026-11-26T03:35:00Z"
+    "download_url": "https://github.com/InkiChang/sakuramedia_javranking/releases/download/v2.0.0/sakuramedia_javranking-2.0.0.zip",
+    "sha256": "e8be534d87af2043de1422603a9c210d04dfccd70d6b16088a615409d330a421",
+    "published_at": "2026-12-13T09:56:12Z"
   },
   "display_name_i18n": {
     "zh-CN": "JavRanking 影片排行榜",
     "en": "JavRanking Movie Rankings"
   },
   "description_i18n": {
-    "zh-CN": "同步 JavRanking 的四个榜单，支持一次手动同步或每周定时更新。",
-    "en": "Sync four JavRanking boards with manual and weekly scheduled updates."
+    "zh-CN": "同步 JavRanking 的七个榜单，支持手动同步与每日定时更新。",
+    "en": "Sync seven JavRanking boards with manual and daily scheduled updates."
   }
 }
