@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.0",
-  "name": "光鸭云盘 v0.2.0",
-  "body": "## 🎉 新功能\n- **支持光鸭云盘外部只读扫描**：可以直接扫描光鸭云盘中已整理好的影片目录并纳入媒体库，不改动网盘中的原文件。\n- **适配存储连接拆层**：同一光鸭云盘账号连接可复用于多个托管库或外部扫描库。\n- **支持文件校验值记录与跨账号秒传**：导入影片时自动记录文件内容校验值，并支持存量补齐与跨账号秒传迁移。\n\n## ✨ 体验优化\n- 跨库迁移时若源文件缺少校验信息会自动补查，目标端也会自动清理迁移过程中产生的空目录。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n",
-  "published_at": "2026-12-14T02:26:36Z",
+  "tag_name": "v0.2.1",
+  "name": "光鸭云盘 v0.2.1",
+  "body": "## ✨ 体验优化\n- 大幅优化光鸭云盘影片缩略图生成速度并显著降低流量消耗：常见 MP4（H.264 / HEVC）改为按文件索引精确拉取关键帧数据，实测单部生成速度提升约 4–7 倍，同时流量消耗降低约 50%–90%。\n- 优化 MKV、WMV 及长关键帧间隔影片的回退抽帧与容器打开速度，在保持低流量的同时减少多帧冗余读取与本地缩放耗时。\n- 缺少时长信息的影片生成缩略图时改为单遍解析，避免重复拉取文件头；任务完成日志新增模式、耗时与实际流量统计。\n\n## 🐛 问题修复\n- 修复部分高码率 / HEVC 大体积影片（如 14 GB 以上）因冗余读取触发单任务 1 GiB 流量上限而导致缩略图永久失败的问题。",
+  "published_at": "2026-12-14T12:32:05Z",
   "assets": [
     {
-      "name": "sakuramedia_guangyapan_provider-0.2.0.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.0/sakuramedia_guangyapan_provider-0.2.0.zip",
-      "digest": "sha256:ae1131872d3c9273257e76ddd812d968ee6c0ccc817777f1910129c30cdedbcf"
+      "name": "sakuramedia_guangyapan_provider-0.2.1.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.1/sakuramedia_guangyapan_provider-0.2.1.zip",
+      "digest": "sha256:942117f04ad63e674de1b2e2605e68535ac959f9d46c90461a6a8a9d3629568f"
     }
   ]
 }
