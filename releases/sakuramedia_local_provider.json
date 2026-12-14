@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.21",
-  "name": "本地存储与 qBittorrent v0.2.21",
-  "body": "## ⚡ 性能提升\n- 导入本地媒体文件并在完成后删除源文件时，优先在同一磁盘内直接建立硬链接，减少整文件拷贝带来的磁盘读写与耗时。\n- 生成本地视频缩略图时直接写入目标文件，省去多余的临时文件重命名开销。\n",
-  "published_at": "2026-12-10T10:47:30Z",
+  "tag_name": "v0.3.0",
+  "name": "本地存储与 qBittorrent v0.3.0",
+  "body": "## 🎉 新功能\n- **支持本地目录外部只读扫描**：可以直接扫描本地硬盘中已整理好的影片目录并纳入媒体库，全程只读，不会移动或修改原文件。\n- **适配存储连接拆层**：本地存储连接与媒体库目录解耦，同一连接可挂载多个托管库或外部扫描库。\n\n## ✨ 体验优化\n- 浏览目录与导入超大文件失败时的中英文错误提示更明确，并补充目录选择器的使用说明。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n",
+  "published_at": "2026-12-14T02:26:33Z",
   "assets": [
     {
-      "name": "sakuramedia_local_provider-0.2.21.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.2.21/sakuramedia_local_provider-0.2.21.zip",
-      "digest": "sha256:124d21fd6941df1ab783c7426cb19b861793ee5f74e285733d85347fb4e08f2c"
+      "name": "sakuramedia_local_provider-0.3.0.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.3.0/sakuramedia_local_provider-0.3.0.zip",
+      "digest": "sha256:f3adda121956dcd9525e57f9d89a9943c01549eca2a2fd949880c3d701acebfb"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.3.3",
-  "name": "JavBus v0.3.3",
-  "body": "## 🐛 问题修复\n- 修复部分影片（如部分 Prestige 早期作品）因原图链接失效导致剧情图全部缺失的问题，现在会自动尝试从备用镜像地址获取剧照。\n",
-  "published_at": "2026-12-12T11:40:15Z",
+  "tag_name": "v0.4.0",
+  "name": "JavBus v0.4.0",
+  "body": "## ✨ 体验优化\n- **适配多源并行刮削与按需下载图片**：刮削时会先快速返回文字资料，再仅下载最终选用的封面与剧照，减少重复下载，多源协作时速度更快、字段补全更完整。\n\n## 🐛 问题修复\n- **修复部分老片剧照缺失问题**：遇到部分老片剧照因图床路径格式差异落到占位图或加载失败时，会自动回退尝试可用的短路径剧照。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n",
+  "published_at": "2026-12-14T02:26:38Z",
   "assets": [
     {
-      "name": "sakuramedia_javbus_metadata-0.3.3.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.3.3/sakuramedia_javbus_metadata-0.3.3.zip",
-      "digest": "sha256:72cd3d8e561d74cb5a4a3de84fab24d4da1006a4ed3d72511bde2687d66a975e"
+      "name": "sakuramedia_javbus_metadata-0.4.0.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.4.0/sakuramedia_javbus_metadata-0.4.0.zip",
+      "digest": "sha256:6d47d7845e8ba6ed1048a12ac6aef56be5c5b2f6f69c59c9b90dc86607184fed"
     }
   ]
 }

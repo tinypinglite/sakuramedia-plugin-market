@@ -11,11 +11,11 @@
   "official": true,
   "source": "external",
   "latest": {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "host_api_version": 18,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javdb_comment-v0.1.2/sakuramedia_javdb_comment-0.1.2.zip",
-    "sha256": "eb3891f1564215d33ed580e6e1a973a9c417e543ea414160c8ac9f4aa4bdf12c",
-    "published_at": "2026-12-09T03:46:10Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javdb_comment-v0.1.3/sakuramedia_javdb_comment-0.1.3.zip",
+    "sha256": "cd49c66534bf4b71e2211c92467448a210e3306f66ca2813802330f2a5ed9222",
+    "published_at": "2026-12-14T02:26:55Z"
   },
   "display_name_i18n": {
     "zh-CN": "SakuraMedia JavDB 评论",

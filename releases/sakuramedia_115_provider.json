@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.3.10",
-  "name": "115 网盘 v0.3.10",
-  "body": "## 🎉 新功能\n- 支持检测并上报 115 离线下载配额状态与预计恢复时间，配合新版后端可在配额用尽后自动冷却并暂停自动追片，不再反复提交失败任务。\n- 插件源码已迁入开源插件仓库，便于公开审阅与社区协作。\n\n## ✨ 体验优化\n- 离线任务清理过程支持分段汇报进度，可在任务中心更清晰地看到清理进展。\n\n## ⚡ 性能提升\n- 定时清理任务会在入队前先做轻量检查，没有待清理内容时不再空跑。\n\n## ⚠️ 兼容性变化\n- 需要后端升级至 v0.17.2-beta.1 及以上版本才能加载使用（升级了插件接口版本以支持配额感知）。\n",
-  "published_at": "2026-12-10T10:57:37Z",
+  "tag_name": "v0.4.0",
+  "name": "115 网盘 v0.4.0",
+  "body": "## 🎉 新功能\n- **支持 115 网盘外部只读扫描**：可以直接扫描 115 网盘中已整理好的影片目录并纳入媒体库，不改动网盘中的原文件。\n- **适配存储连接拆层**：同一 115 账号连接可复用于多个托管库或外部扫描库，避免重复登录。\n- **支持文件校验值记录与跨账号秒传**：导入影片时自动记录文件内容校验值，并支持存量补齐，为 115 跨账号秒传与跨库迁移提供基础能力。\n\n## ✨ 体验优化\n- 跨库迁移读取 115 文件时增加了限速与瞬时错误自动重试，遇到网络波动或服务端临时异常时更稳定。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n",
+  "published_at": "2026-12-14T02:26:34Z",
   "assets": [
     {
-      "name": "sakuramedia_115_provider-0.3.10.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.3.10/sakuramedia_115_provider-0.3.10.zip",
-      "digest": "sha256:9d98b67214cb56d8e778ee2b5d1a044cc910e3198ea96f2e433fc4bbc7e1023a"
+      "name": "sakuramedia_115_provider-0.4.0.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.0/sakuramedia_115_provider-0.4.0.zip",
+      "digest": "sha256:f48f5ce7c976840409e577159ad120973f371faba0abcea46529d6f6c6450d29"
     }
   ]
 }
