@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.9",
-  "name": "SakuraMedia JavDB 排行榜 v0.1.9",
-  "body": "官方编译版：Nuitka 编译，支持 linux/amd64 与 linux/arm64；由 GitHub Release 自动构建并分发。",
-  "published_at": "2026-11-17T07:06:16Z",
+  "tag_name": "v0.1.10",
+  "name": "SakuraMedia JavDB 排行榜 v0.1.10",
+  "body": "## 🐛 问题修复\n- **恢复 JavDB 账号登录能力**：适配 JavDB 新增的图形验证码登录要求，插件内置本地验证码识别模型，在登录需要验证码时自动识别并在识别不准时换图重试，无需手动输入。\n- **优化登录错误提示与重试体验**：登录异常或验证码识别不可用时提供更明确的中英文错误提示，避免误判或重复触发登录请求。\n\n## ⚠️ 兼容性变化\n- **新增运行依赖，升级后需重启容器**：本版本首次引入本地推理运行依赖，安装或升级后请重启后端容器以便自动完成安装；首次安装期间容器需要可正常访问网络。\n- **插件包体积增大**：因内置本地验证码识别模型，安装包体积会比旧版本更大，属于正常现象。",
+  "published_at": "2026-12-14T02:28:40Z",
   "assets": [
     {
-      "name": "sakuramedia_javdb_ranking-0.1.9.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_ranking-v0.1.9/sakuramedia_javdb_ranking-0.1.9.zip",
-      "digest": "sha256:22ed9a0e67c2a443abe9d92601ab0c3a21b4d322ebfa17e4b87b1326c329163b"
+      "name": "sakuramedia_javdb_ranking-0.1.10.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_ranking-v0.1.10/sakuramedia_javdb_ranking-0.1.10.zip",
+      "digest": "sha256:7a8c7fee8fa60697bc5820d0608add828326af044c7d47f63b7cbb384f8e64f7"
     }
   ]
 }
