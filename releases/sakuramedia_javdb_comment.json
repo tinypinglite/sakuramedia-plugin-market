@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.4",
-  "name": "SakuraMedia JavDB 评论 v0.1.4",
-  "body": "## 🐛 问题修复\n- 跟进 JavDB App 更新，适配新版 API 签名，恢复影片评论获取与账号登录功能。",
-  "published_at": "2026-12-15T11:13:58Z",
+  "tag_name": "v0.1.5",
+  "name": "SakuraMedia JavDB 评论 v0.1.5",
+  "body": "## 🐛 问题修复\n- 修复番号带 `FC2-PPV-` 前缀的影片无法获取到 JavDB 评论的问题，现在这类影片可以正常查看最新和最热评论。",
+  "published_at": "2026-12-15T15:00:59Z",
   "assets": [
     {
-      "name": "sakuramedia_javdb_comment-0.1.4.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_comment-v0.1.4/sakuramedia_javdb_comment-0.1.4.zip",
-      "digest": "sha256:5875083d4d54d076fd80756a75cc34ef9ba3d4e91052c49d199896107db39e7d"
+      "name": "sakuramedia_javdb_comment-0.1.5.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_comment-v0.1.5/sakuramedia_javdb_comment-0.1.5.zip",
+      "digest": "sha256:06da90a76722b88502d9cce6f4f1ee61edce9d4257c0b6bb53e2fc21e33f9430"
     }
   ]
 }
