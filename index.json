@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T13:08:05Z",
+  "updated_at": "2026-12-15T11:12:55Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -298,11 +298,11 @@
       ],
       "official": true,
       "latest": {
-        "version": "0.1.10",
+        "version": "0.1.11",
         "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_ranking-v0.1.10/sakuramedia_javdb_ranking-0.1.10.zip",
-        "sha256": "7a8c7fee8fa60697bc5820d0608add828326af044c7d47f63b7cbb384f8e64f7",
-        "published_at": "2026-12-14T02:28:40Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_ranking-v0.1.11/sakuramedia_javdb_ranking-0.1.11.zip",
+        "sha256": "bbb2c64d32b044a1b7d230b1bbada950d80f36580d1b67dd2b32b4336c687644",
+        "published_at": "2026-12-15T11:12:50Z"
       },
       "display_name_i18n": {
         "zh-CN": "SakuraMedia JavDB 排行榜",
