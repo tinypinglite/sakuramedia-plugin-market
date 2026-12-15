@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.3",
-  "name": "SakuraMedia JavDB 评论 v0.1.3",
-  "body": "## 🐛 问题修复\n- **恢复 JavDB 影片评论功能**：适配 JavDB 新增的图形验证码登录要求，插件内置本地验证码识别模型，在登录需要验证码时自动识别并在失败时换图重试，无需手动输入，并与 JavDB 排行榜插件共享登录态。\n- **优化登录异常提示与重试体验**：网络受限、账号异常或验证码识别不可用时提供更明确的中英文错误提示，避免短时间内反复触发无效登录。\n\n## ⚠️ 兼容性变化\n- **新增运行依赖，升级后需重启容器**：本版本首次引入本地推理运行依赖，安装或升级后请重启后端容器以便自动完成安装；首次安装期间容器需要可正常访问网络。\n- **插件包体积增大**：因内置本地验证码识别模型，安装包体积会比旧版本更大，属于正常现象。\n",
-  "published_at": "2026-12-14T02:26:55Z",
+  "tag_name": "v0.1.4",
+  "name": "SakuraMedia JavDB 评论 v0.1.4",
+  "body": "## 🐛 问题修复\n- 跟进 JavDB App 更新，适配新版 API 签名，恢复影片评论获取与账号登录功能。",
+  "published_at": "2026-12-15T11:13:58Z",
   "assets": [
     {
-      "name": "sakuramedia_javdb_comment-0.1.3.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javdb_comment-v0.1.3/sakuramedia_javdb_comment-0.1.3.zip",
-      "digest": "sha256:cd49c66534bf4b71e2211c92467448a210e3306f66ca2813802330f2a5ed9222"
+      "name": "sakuramedia_javdb_comment-0.1.4.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-plugin-market/releases/download/sakuramedia_javdb_comment-v0.1.4/sakuramedia_javdb_comment-0.1.4.zip",
+      "digest": "sha256:5875083d4d54d076fd80756a75cc34ef9ba3d4e91052c49d199896107db39e7d"
     }
   ]
 }
