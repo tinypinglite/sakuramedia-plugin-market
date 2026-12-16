@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T06:57:17Z",
+  "updated_at": "2026-12-16T11:06:17Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -383,11 +383,11 @@
       "official": true,
       "source": "external",
       "latest": {
-        "version": "0.3.0",
+        "version": "0.3.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.3.0/sakuramedia_local_provider-0.3.0.zip",
-        "sha256": "f3adda121956dcd9525e57f9d89a9943c01549eca2a2fd949880c3d701acebfb",
-        "published_at": "2026-12-14T02:26:33Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.3.1/sakuramedia_local_provider-0.3.1.zip",
+        "sha256": "62938e38a519f34da1ffb3d81c81bf7400e6f0b554623bd425089e426ae1e4a4",
+        "published_at": "2026-12-16T11:03:35Z"
       },
       "display_name_i18n": {
         "zh-CN": "本地存储与 qBittorrent",
