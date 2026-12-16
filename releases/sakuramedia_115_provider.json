@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.4.0",
-  "name": "115 网盘 v0.4.0",
-  "body": "## 🎉 新功能\n- **支持 115 网盘外部只读扫描**：可以直接扫描 115 网盘中已整理好的影片目录并纳入媒体库，不改动网盘中的原文件。\n- **适配存储连接拆层**：同一 115 账号连接可复用于多个托管库或外部扫描库，避免重复登录。\n- **支持文件校验值记录与跨账号秒传**：导入影片时自动记录文件内容校验值，并支持存量补齐，为 115 跨账号秒传与跨库迁移提供基础能力。\n\n## ✨ 体验优化\n- 跨库迁移读取 115 文件时增加了限速与瞬时错误自动重试，遇到网络波动或服务端临时异常时更稳定。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n",
-  "published_at": "2026-12-14T02:26:34Z",
+  "tag_name": "v0.4.1",
+  "name": "115 网盘 v0.4.1",
+  "body": "## ✨ 体验优化\n\n- 重构 115 网盘影片缩略图生成路径，移除依赖云端转码的 HLS 抽帧方案，统一改为严格单连接的原文件 HTTP Range 抽帧。\n- 常见 MP4 影片改为按文件索引精确拉取关键帧并采用流水线后台解码，实测单部生成速度较旧版 Range 提升约 3.4 倍、流量消耗降低约 50%；非 MP4（MKV / AVI / WMV 等）使用低流量单关键帧回退抽帧，不再受 115 云端转码可用性限制。\n\n## ⚠️ 配置变更\n\n- 移除插件设置项「缩略图 HLS 分片并发数（`thumbnail_hls_max_workers`）」。旧配置文件中残留该字段时会自动兼容忽略，升级后无需手动修改配置。\n",
+  "published_at": "2026-12-16T06:55:54Z",
   "assets": [
     {
-      "name": "sakuramedia_115_provider-0.4.0.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.0/sakuramedia_115_provider-0.4.0.zip",
-      "digest": "sha256:f48f5ce7c976840409e577159ad120973f371faba0abcea46529d6f6c6450d29"
+      "name": "sakuramedia_115_provider-0.4.1.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.1/sakuramedia_115_provider-0.4.1.zip",
+      "digest": "sha256:be691f34f5b1f54ab32f1552dc8c070755918a7c9c57b5eeaee028ad6adf7595"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.1",
-  "name": "光鸭云盘 v0.2.1",
-  "body": "## ✨ 体验优化\n- 大幅优化光鸭云盘影片缩略图生成速度并显著降低流量消耗：常见 MP4（H.264 / HEVC）改为按文件索引精确拉取关键帧数据，实测单部生成速度提升约 4–7 倍，同时流量消耗降低约 50%–90%。\n- 优化 MKV、WMV 及长关键帧间隔影片的回退抽帧与容器打开速度，在保持低流量的同时减少多帧冗余读取与本地缩放耗时。\n- 缺少时长信息的影片生成缩略图时改为单遍解析，避免重复拉取文件头；任务完成日志新增模式、耗时与实际流量统计。\n\n## 🐛 问题修复\n- 修复部分高码率 / HEVC 大体积影片（如 14 GB 以上）因冗余读取触发单任务 1 GiB 流量上限而导致缩略图永久失败的问题。",
-  "published_at": "2026-12-14T12:32:05Z",
+  "tag_name": "v0.2.2",
+  "name": "光鸭云盘 v0.2.2",
+  "body": "## ✨ 体验优化\n\n- 进一步优化光鸭云盘 MP4 影片缩略图生成速度：自动发现同一影片所在的多个边缘下载节点（最多 3 个），单节点保持串行读取、多节点协同分担并搭配多线程解码，实测平均生成速度再提升约 2.3 倍，单部耗时由约 188 秒降至约 81 秒（约 45 部/小时），全程无 503 限流报错。\n- 任一边缘节点读取失败时自动摘除并由其余节点接管剩余任务，任务完成日志新增实际参与节点数统计。\n",
+  "published_at": "2026-12-16T06:55:53Z",
   "assets": [
     {
-      "name": "sakuramedia_guangyapan_provider-0.2.1.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.1/sakuramedia_guangyapan_provider-0.2.1.zip",
-      "digest": "sha256:942117f04ad63e674de1b2e2605e68535ac959f9d46c90461a6a8a9d3629568f"
+      "name": "sakuramedia_guangyapan_provider-0.2.2.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.2/sakuramedia_guangyapan_provider-0.2.2.zip",
+      "digest": "sha256:25c701d18e8df0a5c8b79e18f6ba38333b8b6330037b9599b63546dc0060671c"
     }
   ]
 }
