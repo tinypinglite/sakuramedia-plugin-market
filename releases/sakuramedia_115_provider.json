@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.4.2",
-  "name": "115 网盘 v0.4.2",
-  "body": "## 🐛 问题修复\n\n- 修复在非 MP4 回退缩略图抽帧处理 `.mpg`（MPEG-PS）等容器视频时，因 `av.open()` 通过 `options` 传递 `probesize` 触发 PyAV 15.x 底层内存越界崩溃（`SIGBUS` / `SIGSEGV`）的问题，改为通过 `container_options` 传递容器级探测参数。",
-  "published_at": "2026-12-18T00:48:42Z",
+  "tag_name": "v0.4.3",
+  "name": "115 网盘 v0.4.3",
+  "body": "## ✨ 体验优化\n\n- 跨库迁移到 115 网盘时，若源媒体缺少 SHA-1，会明确标记为「源媒体缺少 SHA-1」并跳过，不再误显示为「目标端未命中」（需配合新版后端与客户端展示细分原因；旧版后端下仍可正常兼容并沿用原有显示）。\n",
+  "published_at": "2026-12-18T07:52:11Z",
   "assets": [
     {
-      "name": "sakuramedia_115_provider-0.4.2.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.2/sakuramedia_115_provider-0.4.2.zip",
-      "digest": "sha256:e8b9205c7b081777a98bb18add97e74637bf15eb2a44c301565bfe2707330d88"
+      "name": "sakuramedia_115_provider-0.4.3.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.3/sakuramedia_115_provider-0.4.3.zip",
+      "digest": "sha256:92d935047e4b42b559a29be184e41ec7f188f7bff9ab3d13e6f979d14bbe7f42"
     }
   ]
 }
