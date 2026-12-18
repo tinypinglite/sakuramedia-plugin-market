@@ -1,0 +1,28 @@
+{
+  "plugin_id": "sakuramedia_mgstage_metadata",
+  "display_name": "MGStage",
+  "description": "按番号从 MGStage 提供影片元数据（覆盖 PRESTIGE 系列及素人独占作品，含日文简介与剧照）。",
+  "author": "SakuraMedia",
+  "repo": "tinypinglite/sakuramedia-open-plugins",
+  "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
+  "categories": [
+    "metadata"
+  ],
+  "official": true,
+  "source": "external",
+  "display_name_i18n": {
+    "zh-CN": "MGStage",
+    "en": "MGStage"
+  },
+  "description_i18n": {
+    "zh-CN": "按番号从 MGStage 提供影片元数据（覆盖 PRESTIGE 系列及素人独占作品，含日文简介与剧照）。",
+    "en": "Provides movie metadata from MGStage by movie number, covering PRESTIGE and amateur exclusives with Japanese summaries and plot images."
+  },
+  "latest": {
+    "version": "0.1.0",
+    "host_api_version": 20,
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_mgstage_metadata-v0.1.0/sakuramedia_mgstage_metadata-0.1.0.zip",
+    "sha256": "272731ece60116255f6daefa7055c2a479e148616ba685a0cff43ecdda264524",
+    "published_at": "2026-12-19T03:54:21Z"
+  }
+}
