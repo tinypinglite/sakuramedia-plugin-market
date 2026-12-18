@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.4.1",
-  "name": "115 网盘 v0.4.1",
-  "body": "## ✨ 体验优化\n\n- 重构 115 网盘影片缩略图生成路径，移除依赖云端转码的 HLS 抽帧方案，统一改为严格单连接的原文件 HTTP Range 抽帧。\n- 常见 MP4 影片改为按文件索引精确拉取关键帧并采用流水线后台解码，实测单部生成速度较旧版 Range 提升约 3.4 倍、流量消耗降低约 50%；非 MP4（MKV / AVI / WMV 等）使用低流量单关键帧回退抽帧，不再受 115 云端转码可用性限制。\n\n## ⚠️ 配置变更\n\n- 移除插件设置项「缩略图 HLS 分片并发数（`thumbnail_hls_max_workers`）」。旧配置文件中残留该字段时会自动兼容忽略，升级后无需手动修改配置。\n",
-  "published_at": "2026-12-16T06:55:54Z",
+  "tag_name": "v0.4.2",
+  "name": "115 网盘 v0.4.2",
+  "body": "## 🐛 问题修复\n\n- 修复在非 MP4 回退缩略图抽帧处理 `.mpg`（MPEG-PS）等容器视频时，因 `av.open()` 通过 `options` 传递 `probesize` 触发 PyAV 15.x 底层内存越界崩溃（`SIGBUS` / `SIGSEGV`）的问题，改为通过 `container_options` 传递容器级探测参数。",
+  "published_at": "2026-12-18T00:48:42Z",
   "assets": [
     {
-      "name": "sakuramedia_115_provider-0.4.1.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.1/sakuramedia_115_provider-0.4.1.zip",
-      "digest": "sha256:be691f34f5b1f54ab32f1552dc8c070755918a7c9c57b5eeaee028ad6adf7595"
+      "name": "sakuramedia_115_provider-0.4.2.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.2/sakuramedia_115_provider-0.4.2.zip",
+      "digest": "sha256:e8b9205c7b081777a98bb18add97e74637bf15eb2a44c301565bfe2707330d88"
     }
   ]
 }

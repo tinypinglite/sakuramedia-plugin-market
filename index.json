@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T11:06:17Z",
+  "updated_at": "2026-12-18T05:55:52Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -15,11 +15,11 @@
       "official": true,
       "source": "external",
       "latest": {
-        "version": "0.4.1",
+        "version": "0.4.2",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.1/sakuramedia_115_provider-0.4.1.zip",
-        "sha256": "be691f34f5b1f54ab32f1552dc8c070755918a7c9c57b5eeaee028ad6adf7595",
-        "published_at": "2026-12-16T06:55:54Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.2/sakuramedia_115_provider-0.4.2.zip",
+        "sha256": "e8b9205c7b081777a98bb18add97e74637bf15eb2a44c301565bfe2707330d88",
+        "published_at": "2026-12-18T00:48:42Z"
       }
     },
     {
@@ -195,11 +195,11 @@
       "official": true,
       "source": "external",
       "latest": {
-        "version": "0.2.2",
+        "version": "0.2.3",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.2/sakuramedia_guangyapan_provider-0.2.2.zip",
-        "sha256": "25c701d18e8df0a5c8b79e18f6ba38333b8b6330037b9599b63546dc0060671c",
-        "published_at": "2026-12-16T06:55:53Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.3/sakuramedia_guangyapan_provider-0.2.3.zip",
+        "sha256": "70f9b9cf529efdc3ad303d94c824e19fff8ce038395d1c4551a29fccf96d3730",
+        "published_at": "2026-12-18T00:48:41Z"
       }
     },
     {

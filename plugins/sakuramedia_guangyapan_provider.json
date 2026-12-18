@@ -11,10 +11,10 @@
   "official": true,
   "source": "external",
   "latest": {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "host_api_version": 20,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.2/sakuramedia_guangyapan_provider-0.2.2.zip",
-    "sha256": "25c701d18e8df0a5c8b79e18f6ba38333b8b6330037b9599b63546dc0060671c",
-    "published_at": "2026-12-16T06:55:53Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.3/sakuramedia_guangyapan_provider-0.2.3.zip",
+    "sha256": "70f9b9cf529efdc3ad303d94c824e19fff8ce038395d1c4551a29fccf96d3730",
+    "published_at": "2026-12-18T00:48:41Z"
   }
 }

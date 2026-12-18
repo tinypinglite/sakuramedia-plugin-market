@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.2",
-  "name": "光鸭云盘 v0.2.2",
-  "body": "## ✨ 体验优化\n\n- 进一步优化光鸭云盘 MP4 影片缩略图生成速度：自动发现同一影片所在的多个边缘下载节点（最多 3 个），单节点保持串行读取、多节点协同分担并搭配多线程解码，实测平均生成速度再提升约 2.3 倍，单部耗时由约 188 秒降至约 81 秒（约 45 部/小时），全程无 503 限流报错。\n- 任一边缘节点读取失败时自动摘除并由其余节点接管剩余任务，任务完成日志新增实际参与节点数统计。\n",
-  "published_at": "2026-12-16T06:55:53Z",
+  "tag_name": "v0.2.3",
+  "name": "光鸭云盘 v0.2.3",
+  "body": "## 🐛 问题修复\n\n- 修复在导入探测或缩略图抽帧处理 `.mpg`（MPEG-PS）等容器视频时，因 `av.open()` 通过 `options` 传递 `probesize` 触发 PyAV 15.x 底层内存越界崩溃（`SIGBUS` / `SIGSEGV`）并导致后端服务反复重启的问题，改为通过 `container_options` 传递容器级探测参数。",
+  "published_at": "2026-12-18T00:48:41Z",
   "assets": [
     {
-      "name": "sakuramedia_guangyapan_provider-0.2.2.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.2/sakuramedia_guangyapan_provider-0.2.2.zip",
-      "digest": "sha256:25c701d18e8df0a5c8b79e18f6ba38333b8b6330037b9599b63546dc0060671c"
+      "name": "sakuramedia_guangyapan_provider-0.2.3.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.3/sakuramedia_guangyapan_provider-0.2.3.zip",
+      "digest": "sha256:70f9b9cf529efdc3ad303d94c824e19fff8ce038395d1c4551a29fccf96d3730"
     }
   ]
 }
