@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:55:07Z",
+  "updated_at": "2026-12-18T08:29:07Z",
   "frontend": {
     "repo": "tinypinglite/sakuramedia",
-    "tag_name": "v0.18.2",
-    "published_at": "2026-12-18T06:42:39Z"
+    "tag_name": "v0.18.3",
+    "published_at": "2026-12-18T08:17:44Z"
   },
   "backend": {
     "repo": "tinypinglite/sakuramediabe",
-    "tag_name": "v0.18.3",
-    "published_at": "2026-12-18T06:42:34Z"
+    "tag_name": "v0.18.4",
+    "published_at": "2026-12-18T08:17:40Z"
   }
 }
