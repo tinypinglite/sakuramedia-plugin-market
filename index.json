@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T03:56:25Z",
+  "updated_at": "2026-12-19T04:02:01Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -453,26 +453,6 @@
         "en": "Connects to JavLibrary and MissAV, offering best-rated, most-wanted, daily, weekly and monthly trending boards, and registers scheduled sync jobs."
       },
       "source": "market"
-    },
-    {
-      "plugin_id": "sakuramedia_movie_scrape_translate",
-      "display_name": "SakuraMedia 影片文案抓取与翻译",
-      "description": "从 DMM 抓取影片的日文标题和简介，可选翻译成中文后写回影片标题与简介。",
-      "author": "tinyping",
-      "repo": "tinypinglite/sakuramedia-open-plugins",
-      "homepage": "https://github.com/tinypinglite/sakuramedia-open-plugins",
-      "categories": [
-        "metadata"
-      ],
-      "official": true,
-      "source": "external",
-      "latest": {
-        "version": "0.0.7",
-        "host_api_version": 18,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_movie_scrape_translate-v0.0.7/sakuramedia_movie_scrape_translate-0.0.7.zip",
-        "sha256": "0415059dbf1ff8536093399d898e1e74e45428378b86e4c827dc9b300aaab45f",
-        "published_at": "2026-12-09T07:03:42Z"
-      }
     },
     {
       "plugin_id": "sakuramedia_new_more_movies",
