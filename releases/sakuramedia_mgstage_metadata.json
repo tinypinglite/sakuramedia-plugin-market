@@ -1,0 +1,13 @@
+{
+  "tag_name": "v0.1.0",
+  "name": "MGStage v0.1.0",
+  "body": "## 🎉 新功能\n- 新增 MGStage 元数据插件，支持按番号获取影片标题、日文简介、发行日期、时长、片商、系列、演员、标签、封面和剧照，覆盖 DMM 未收录的 PRESTIGE 系列及素人独占作品。\n- 发行日期优先使用配信开始日，缺失时自动回退商品发售日。\n- 素人作品在没有演员链接时不会把年龄和职业描述误当作演员名入库。\n",
+  "published_at": "2026-12-19T03:54:21Z",
+  "assets": [
+    {
+      "name": "sakuramedia_mgstage_metadata-0.1.0.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_mgstage_metadata-v0.1.0/sakuramedia_mgstage_metadata-0.1.0.zip",
+      "digest": "sha256:272731ece60116255f6daefa7055c2a479e148616ba685a0cff43ecdda264524"
+    }
+  ]
+}
