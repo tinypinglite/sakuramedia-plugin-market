@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.4",
-  "name": "光鸭云盘 v0.2.4",
-  "body": "## ✨ 体验优化\n\n- 跨库迁移到光鸭云盘时，若源媒体缺少 MD5，会明确标记为「源媒体缺少 MD5」并跳过，不再误显示为「目标端未命中」（需配合新版后端与客户端展示细分原因；旧版后端下仍可正常兼容并沿用原有显示）。\n",
-  "published_at": "2026-12-18T07:52:10Z",
+  "tag_name": "v0.2.5",
+  "name": "光鸭云盘 v0.2.5",
+  "body": "## 🐛 问题修复\n\n- 修复了光鸭云盘在同时进行下载提交、目录清理和任务导入时，容易因列表分页波动而报错并导致下载任务卡在「导入失败」的问题；现在列表读取顺序更稳定，遇到其他无关目录变动也不会中断当前任务，偶发波动时会自动重试。\n",
+  "published_at": "2026-12-20T01:48:05Z",
   "assets": [
     {
-      "name": "sakuramedia_guangyapan_provider-0.2.4.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.4/sakuramedia_guangyapan_provider-0.2.4.zip",
-      "digest": "sha256:fd4adf16b362d830f37d412a0aeb20e5151d532098253952d84445e620047d7d"
+      "name": "sakuramedia_guangyapan_provider-0.2.5.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.5/sakuramedia_guangyapan_provider-0.2.5.zip",
+      "digest": "sha256:b0fe506fc53b856c82f45e92d66010460b7654bdaff8316c1cd717a85327a55f"
     }
   ]
 }
