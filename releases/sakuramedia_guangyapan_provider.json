@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.5",
-  "name": "光鸭云盘 v0.2.5",
-  "body": "## 🐛 问题修复\n\n- 修复了光鸭云盘在同时进行下载提交、目录清理和任务导入时，容易因列表分页波动而报错并导致下载任务卡在「导入失败」的问题；现在列表读取顺序更稳定，遇到其他无关目录变动也不会中断当前任务，偶发波动时会自动重试。\n",
-  "published_at": "2026-12-20T01:48:05Z",
+  "tag_name": "v0.2.6",
+  "name": "光鸭云盘 v0.2.6",
+  "body": "## ✨ 体验优化\n- 代理播放接入后端统一的分段缓存与播放通道，支持有界并发分段预读与直链过期前主动刷新，提升拖动进度和长时间播放的稳定性。\n- 配合新版后端播放代理时，支持对音视频交错异常的 MP4 影片在播放时自动优化读取，无需改写网盘原文件。\n\n## ⚠️ 兼容性变化\n- 建议同时将后端升级到 v0.18.7 及以上以启用新的播放通道能力；在旧版后端上仍会自动回退到原有代理播放方式，不影响正常使用。\n",
+  "published_at": "2026-12-22T01:06:49Z",
   "assets": [
     {
-      "name": "sakuramedia_guangyapan_provider-0.2.5.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.5/sakuramedia_guangyapan_provider-0.2.5.zip",
-      "digest": "sha256:b0fe506fc53b856c82f45e92d66010460b7654bdaff8316c1cd717a85327a55f"
+      "name": "sakuramedia_guangyapan_provider-0.2.6.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.6/sakuramedia_guangyapan_provider-0.2.6.zip",
+      "digest": "sha256:42f0b58bea8d41d76344bdf8f535d14150caff60c59e25fdc33c7a86054f73ac"
     }
   ]
 }

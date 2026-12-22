@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.3.1",
-  "name": "本地存储与 qBittorrent v0.3.1",
-  "body": "## 🐛 问题修复\n- 修复在 qBittorrent 中开启全局自动管理时，新提交的下载任务可能忽略插件配置的下载目录、落入默认目录而无法自动导入的问题。\n",
-  "published_at": "2026-12-16T11:03:35Z",
+  "tag_name": "v0.3.2",
+  "name": "本地存储与 qBittorrent v0.3.2",
+  "body": "## ✨ 体验优化\n- 本地媒体代理播放接入后端统一的分段缓存与播放通道；配合新版后端使用时，可对音视频交错异常的本地 MP4 影片在不改动原文件的情况下流畅起播和拖动。\n\n## ⚠️ 兼容性变化\n- 建议同时将后端升级到 v0.18.7 及以上以启用新的播放通道能力；在旧版后端上仍会自动回退到原有代理播放方式，不影响正常使用。\n",
+  "published_at": "2026-12-22T01:06:51Z",
   "assets": [
     {
-      "name": "sakuramedia_local_provider-0.3.1.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.3.1/sakuramedia_local_provider-0.3.1.zip",
-      "digest": "sha256:62938e38a519f34da1ffb3d81c81bf7400e6f0b554623bd425089e426ae1e4a4"
+      "name": "sakuramedia_local_provider-0.3.2.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_local_provider-v0.3.2/sakuramedia_local_provider-0.3.2.zip",
+      "digest": "sha256:6cdff05062e3fb5a0d878ebfb579c5f651efdbe4c4aadf22f0f338f8df546585"
     }
   ]
 }

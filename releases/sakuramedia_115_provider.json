@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.4.3",
-  "name": "115 网盘 v0.4.3",
-  "body": "## ✨ 体验优化\n\n- 跨库迁移到 115 网盘时，若源媒体缺少 SHA-1，会明确标记为「源媒体缺少 SHA-1」并跳过，不再误显示为「目标端未命中」（需配合新版后端与客户端展示细分原因；旧版后端下仍可正常兼容并沿用原有显示）。\n",
-  "published_at": "2026-12-18T07:52:11Z",
+  "tag_name": "v0.4.4",
+  "name": "115 网盘 v0.4.4",
+  "body": "## ✨ 体验优化\n- 代理播放接入后端统一的分段缓存与播放通道，对 115 网盘采用单路有序读取与限流保护，降低播放和拖动进度时触发并发限流或卡顿的概率；直链失效时会自动刷新重试。\n- 配合新版后端播放代理时，支持对音视频交错异常的 MP4 影片在播放时自动优化读取，无需改写网盘原文件。\n\n## ⚠️ 兼容性变化\n- 建议同时将后端升级到 v0.18.7 及以上以启用新的播放通道能力；在旧版后端上仍会自动回退到原有代理播放方式，不影响正常使用。\n",
+  "published_at": "2026-12-22T01:06:48Z",
   "assets": [
     {
-      "name": "sakuramedia_115_provider-0.4.3.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.3/sakuramedia_115_provider-0.4.3.zip",
-      "digest": "sha256:92d935047e4b42b559a29be184e41ec7f188f7bff9ab3d13e6f979d14bbe7f42"
+      "name": "sakuramedia_115_provider-0.4.4.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_115_provider-v0.4.4/sakuramedia_115_provider-0.4.4.zip",
+      "digest": "sha256:e0099defa78ba9ce46432327bb0c4942b5337603369c68ef3cac92c552af2ae7"
     }
   ]
 }
