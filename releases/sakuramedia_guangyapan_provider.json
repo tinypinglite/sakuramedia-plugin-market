@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.6",
-  "name": "光鸭云盘 v0.2.6",
-  "body": "## ✨ 体验优化\n- 代理播放接入后端统一的分段缓存与播放通道，支持有界并发分段预读与直链过期前主动刷新，提升拖动进度和长时间播放的稳定性。\n- 配合新版后端播放代理时，支持对音视频交错异常的 MP4 影片在播放时自动优化读取，无需改写网盘原文件。\n\n## ⚠️ 兼容性变化\n- 建议同时将后端升级到 v0.18.7 及以上以启用新的播放通道能力；在旧版后端上仍会自动回退到原有代理播放方式，不影响正常使用。\n",
-  "published_at": "2026-12-22T01:06:49Z",
+  "tag_name": "v0.2.7",
+  "name": "光鸭云盘 v0.2.7",
+  "body": "## 🐛 问题修复\n- 适配光鸭云盘列表单页返回条数限制，修复媒体库扫描漏读导致大量正常影片被误判为失效的问题，并修复大目录翻页浏览和回收站检查遗漏文件的问题。\n- 修复网盘文件同时增删时偶发的翻页异常，以及单个离线任务目录异常时影响其他下载任务状态同步的问题。\n\n## ⚡ 性能提升\n- 媒体库扫描减少冗余目录拉取，离线下载状态同步与下载导入改为按任务目录直接检查并记住已确认就绪的完成任务，显著缩短同步与导入耗时，大容量网盘下运行更稳定。\n- 优化空目录清理任务，没有需要清理的目录时跳过重复扫描，减少多余请求。\n",
+  "published_at": "2026-12-26T12:28:58Z",
   "assets": [
     {
-      "name": "sakuramedia_guangyapan_provider-0.2.6.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.6/sakuramedia_guangyapan_provider-0.2.6.zip",
-      "digest": "sha256:42f0b58bea8d41d76344bdf8f535d14150caff60c59e25fdc33c7a86054f73ac"
+      "name": "sakuramedia_guangyapan_provider-0.2.7.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_guangyapan_provider-v0.2.7/sakuramedia_guangyapan_provider-0.2.7.zip",
+      "digest": "sha256:e60ac4157f1561ac3e74e25865586bf5d6e9603a85f7cfe201b32fe6daacee85"
     }
   ]
 }
