@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:31:37Z",
+  "updated_at": "2026-12-26T12:51:23Z",
   "plugins": [
     {
       "plugin_id": "sakuramedia_115_provider",
@@ -54,11 +54,11 @@
       ],
       "official": true,
       "latest": {
-        "version": "0.3.0",
+        "version": "0.3.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_avmoo_metadata-v0.3.0/sakuramedia_avmoo_metadata-0.3.0.zip",
-        "sha256": "1614c1f6218ab8a4e5a2d6862aab75866763c084e7f43e0efda697d412ad41e1",
-        "published_at": "2026-12-14T02:26:40Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_avmoo_metadata-v0.3.1/sakuramedia_avmoo_metadata-0.3.1.zip",
+        "sha256": "f05767eb97e9f10f310f3f038c91f1b52f96201b70b9fbedf908bbb8f6e6082a",
+        "published_at": "2026-12-26T12:49:09Z"
       },
       "display_name_i18n": {
         "zh-CN": "AVMOO",
@@ -82,11 +82,11 @@
       ],
       "official": true,
       "latest": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_dmm_metadata-v0.2.0/sakuramedia_dmm_metadata-0.2.0.zip",
-        "sha256": "d8407fc883e6e3cc3e4b0468a223b3c3a895ef61981393763d49d63317b5146d",
-        "published_at": "2026-12-14T02:26:42Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_dmm_metadata-v0.2.1/sakuramedia_dmm_metadata-0.2.1.zip",
+        "sha256": "520a74a81772d7ac74404b32f36493953bf36722921dc095dbdc9796a86515e7",
+        "published_at": "2026-12-26T12:49:11Z"
       },
       "display_name_i18n": {
         "zh-CN": "DMM / FANZA",
@@ -110,11 +110,11 @@
       ],
       "official": true,
       "latest": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2_metadata-v0.2.0/sakuramedia_fc2_metadata-0.2.0.zip",
-        "sha256": "24eabd9b51023deb5cbb346b9eba70f506ca4ef77ebf2dda9dcfa9c825820f4b",
-        "published_at": "2026-12-14T02:26:44Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2_metadata-v0.2.1/sakuramedia_fc2_metadata-0.2.1.zip",
+        "sha256": "3d86fb596114be7dfed4e1055ff6a68cb94892d92de23dc7935c2b0f4b65e7a9",
+        "published_at": "2026-12-26T12:49:17Z"
       },
       "display_name_i18n": {
         "zh-CN": "FC2",
@@ -138,11 +138,11 @@
       ],
       "official": true,
       "latest": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2cmadb_metadata-v0.2.0/sakuramedia_fc2cmadb_metadata-0.2.0.zip",
-        "sha256": "cdb1f19573ff49e96539556e8d8d4b50167de82576fe7eb8e714b48806619149",
-        "published_at": "2026-12-14T02:26:46Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2cmadb_metadata-v0.2.1/sakuramedia_fc2cmadb_metadata-0.2.1.zip",
+        "sha256": "4ebc0b21f09fff8fc0d7fc599a21fad4f89ccc172de1e6a5fe1ea84dd67bfdda",
+        "published_at": "2026-12-26T12:49:19Z"
       },
       "display_name_i18n": {
         "zh-CN": "FC2CMADB",
@@ -175,11 +175,11 @@
         "en": "Provides FC2 movie metadata from FC2DB by product number, including actors, seller, and tags."
       },
       "latest": {
-        "version": "0.1.0",
+        "version": "0.1.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2db_metadata-v0.1.0/sakuramedia_fc2db_metadata-0.1.0.zip",
-        "sha256": "04e8998885354a3dc80adc7f1136f153df8ac913e90c245e72491523f751b480",
-        "published_at": "2026-12-14T02:26:53Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2db_metadata-v0.1.1/sakuramedia_fc2db_metadata-0.1.1.zip",
+        "sha256": "e99cfb23bcd86896ec8900b83b2ec0fc2270cb4ed2c64de4af28aac91774fe83",
+        "published_at": "2026-12-26T12:49:21Z"
       }
     },
     {
@@ -223,11 +223,11 @@
         "en": "Provides movie metadata from JAV321 by movie number, covering DMM, MGS amateur, and selected uncensored titles with plot images."
       },
       "latest": {
-        "version": "0.1.0",
+        "version": "0.1.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_jav321_metadata-v0.1.0/sakuramedia_jav321_metadata-0.1.0.zip",
-        "sha256": "5729604b0b003b28781af9ece0b6761ad83915ac772240860ab90ef492e808f9",
-        "published_at": "2026-12-14T02:26:51Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_jav321_metadata-v0.1.1/sakuramedia_jav321_metadata-0.1.1.zip",
+        "sha256": "b58d04b7c68a61b692a48f3209b0d6e6dac1e197313a3c3ab07a74e9587f753d",
+        "published_at": "2026-12-26T12:49:23Z"
       }
     },
     {
@@ -243,11 +243,11 @@
       "official": true,
       "source": "external",
       "latest": {
-        "version": "0.4.0",
+        "version": "0.4.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.4.0/sakuramedia_javbus_metadata-0.4.0.zip",
-        "sha256": "6d47d7845e8ba6ed1048a12ac6aef56be5c5b2f6f69c59c9b90dc86607184fed",
-        "published_at": "2026-12-14T02:26:38Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_javbus_metadata-v0.4.1/sakuramedia_javbus_metadata-0.4.1.zip",
+        "sha256": "6146ff61926a5fec558e844370503009d9e44d7ec3d6bea473508e0e84453ff0",
+        "published_at": "2026-12-26T12:49:13Z"
       },
       "display_name_i18n": {
         "zh-CN": "JavBus",
@@ -419,11 +419,11 @@
         "en": "Provides movie metadata from MGStage by movie number, covering PRESTIGE and amateur exclusives with Japanese summaries and plot images."
       },
       "latest": {
-        "version": "0.1.0",
+        "version": "0.1.1",
         "host_api_version": 20,
-        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_mgstage_metadata-v0.1.0/sakuramedia_mgstage_metadata-0.1.0.zip",
-        "sha256": "272731ece60116255f6daefa7055c2a479e148616ba685a0cff43ecdda264524",
-        "published_at": "2026-12-19T03:54:21Z"
+        "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_mgstage_metadata-v0.1.1/sakuramedia_mgstage_metadata-0.1.1.zip",
+        "sha256": "de1e15fa5a6c6275c596bda8497ed68148e92877870d7562bfcbf275a5a02ce9",
+        "published_at": "2026-12-26T12:49:15Z"
       }
     },
     {

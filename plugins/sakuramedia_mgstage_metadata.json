@@ -19,10 +19,10 @@
     "en": "Provides movie metadata from MGStage by movie number, covering PRESTIGE and amateur exclusives with Japanese summaries and plot images."
   },
   "latest": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "host_api_version": 20,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_mgstage_metadata-v0.1.0/sakuramedia_mgstage_metadata-0.1.0.zip",
-    "sha256": "272731ece60116255f6daefa7055c2a479e148616ba685a0cff43ecdda264524",
-    "published_at": "2026-12-19T03:54:21Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_mgstage_metadata-v0.1.1/sakuramedia_mgstage_metadata-0.1.1.zip",
+    "sha256": "de1e15fa5a6c6275c596bda8497ed68148e92877870d7562bfcbf275a5a02ce9",
+    "published_at": "2026-12-26T12:49:15Z"
   }
 }

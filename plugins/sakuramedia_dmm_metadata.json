@@ -10,11 +10,11 @@
   ],
   "official": true,
   "latest": {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "host_api_version": 20,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_dmm_metadata-v0.2.0/sakuramedia_dmm_metadata-0.2.0.zip",
-    "sha256": "d8407fc883e6e3cc3e4b0468a223b3c3a895ef61981393763d49d63317b5146d",
-    "published_at": "2026-12-14T02:26:42Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_dmm_metadata-v0.2.1/sakuramedia_dmm_metadata-0.2.1.zip",
+    "sha256": "520a74a81772d7ac74404b32f36493953bf36722921dc095dbdc9796a86515e7",
+    "published_at": "2026-12-26T12:49:11Z"
   },
   "display_name_i18n": {
     "zh-CN": "DMM / FANZA",

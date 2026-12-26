@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.0",
-  "name": "JAV321 v0.1.0",
-  "body": "## 🎉 新功能\n- **新增 JAV321 元数据来源**：按番号抓取 DMM / FANZA、MGS 素人、VR 及部分老无码作品的日文标题、发行日期、厂牌、封面与剧照，并为老片与素人作品提供时长、标签及日文简介。\n- **素人番号精准匹配**：支持 MGS 素人去数字前缀查询，并做严格番号核验，避免模糊串号。\n- **直连免验证**：无需浏览器验证或特殊登录凭证，支持自定义请求超时与最小请求间隔；老片剧照自动兼容回退短路径。\n\n## 📝 已知限制\n- 源站不提供导演信息，2025 年以来部分 DMM 新片在源站缺少时长与简介，建议在多源配置中与 R18.dev、DMM / FANZA 等来源搭配使用。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n",
-  "published_at": "2026-12-14T02:26:51Z",
+  "tag_name": "v0.1.1",
+  "name": "JAV321 v0.1.1",
+  "body": "## 🐛 问题修复\n- 修复最小请求间隔限制未生效的问题，现在元数据抓取请求会严格按配置的间隔限速，降低触发站点限流或拦截的风险；同时图片下载不计入请求间隔，避免拖慢图片加载。\n\n## ✨ 体验优化\n- 更新插件设置中请求间隔项的名称和说明，配置含义更清晰。\n",
+  "published_at": "2026-12-26T12:49:23Z",
   "assets": [
     {
-      "name": "sakuramedia_jav321_metadata-0.1.0.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_jav321_metadata-v0.1.0/sakuramedia_jav321_metadata-0.1.0.zip",
-      "digest": "sha256:5729604b0b003b28781af9ece0b6761ad83915ac772240860ab90ef492e808f9"
+      "name": "sakuramedia_jav321_metadata-0.1.1.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_jav321_metadata-v0.1.1/sakuramedia_jav321_metadata-0.1.1.zip",
+      "digest": "sha256:b58d04b7c68a61b692a48f3209b0d6e6dac1e197313a3c3ab07a74e9587f753d"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.2.0",
-  "name": "FC2 v0.2.0",
-  "body": "## ✨ 体验优化\n- **适配多源并行刮削与 FC2 番号自动分流**：仅针对 FC2 番号发起抓取，避免对其他番号产生无效请求；先返回文字资料再按需下载封面与样张，多源协作更高效。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n- 本插件源码已公开并迁移至开源插件仓库维护，插件市场会自动同步更新，日常安装与升级方式不变。\n",
-  "published_at": "2026-12-14T02:26:44Z",
+  "tag_name": "v0.2.1",
+  "name": "FC2 v0.2.1",
+  "body": "## 🐛 问题修复\n- 修复最小请求间隔限制未生效的问题，现在元数据抓取请求会严格按配置的间隔限速，降低触发站点限流或拦截的风险；同时图片下载不计入请求间隔，避免拖慢图片加载。\n\n## ✨ 体验优化\n- 更新插件设置中请求间隔项的名称和说明，配置含义更清晰。\n",
+  "published_at": "2026-12-26T12:49:17Z",
   "assets": [
     {
-      "name": "sakuramedia_fc2_metadata-0.2.0.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2_metadata-v0.2.0/sakuramedia_fc2_metadata-0.2.0.zip",
-      "digest": "sha256:24eabd9b51023deb5cbb346b9eba70f506ca4ef77ebf2dda9dcfa9c825820f4b"
+      "name": "sakuramedia_fc2_metadata-0.2.1.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2_metadata-v0.2.1/sakuramedia_fc2_metadata-0.2.1.zip",
+      "digest": "sha256:3d86fb596114be7dfed4e1055ff6a68cb94892d92de23dc7935c2b0f4b65e7a9"
     }
   ]
 }

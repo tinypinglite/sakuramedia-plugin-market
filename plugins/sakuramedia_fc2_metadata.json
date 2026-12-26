@@ -10,11 +10,11 @@
   ],
   "official": true,
   "latest": {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "host_api_version": 20,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2_metadata-v0.2.0/sakuramedia_fc2_metadata-0.2.0.zip",
-    "sha256": "24eabd9b51023deb5cbb346b9eba70f506ca4ef77ebf2dda9dcfa9c825820f4b",
-    "published_at": "2026-12-14T02:26:44Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2_metadata-v0.2.1/sakuramedia_fc2_metadata-0.2.1.zip",
+    "sha256": "3d86fb596114be7dfed4e1055ff6a68cb94892d92de23dc7935c2b0f4b65e7a9",
+    "published_at": "2026-12-26T12:49:17Z"
   },
   "display_name_i18n": {
     "zh-CN": "FC2",

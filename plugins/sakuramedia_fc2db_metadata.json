@@ -19,10 +19,10 @@
     "en": "Provides FC2 movie metadata from FC2DB by product number, including actors, seller, and tags."
   },
   "latest": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "host_api_version": 20,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2db_metadata-v0.1.0/sakuramedia_fc2db_metadata-0.1.0.zip",
-    "sha256": "04e8998885354a3dc80adc7f1136f153df8ac913e90c245e72491523f751b480",
-    "published_at": "2026-12-14T02:26:53Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2db_metadata-v0.1.1/sakuramedia_fc2db_metadata-0.1.1.zip",
+    "sha256": "e99cfb23bcd86896ec8900b83b2ec0fc2270cb4ed2c64de4af28aac91774fe83",
+    "published_at": "2026-12-26T12:49:21Z"
   }
 }

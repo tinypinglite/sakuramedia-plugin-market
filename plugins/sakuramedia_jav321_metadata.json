@@ -19,10 +19,10 @@
     "en": "Provides movie metadata from JAV321 by movie number, covering DMM, MGS amateur, and selected uncensored titles with plot images."
   },
   "latest": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "host_api_version": 20,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_jav321_metadata-v0.1.0/sakuramedia_jav321_metadata-0.1.0.zip",
-    "sha256": "5729604b0b003b28781af9ece0b6761ad83915ac772240860ab90ef492e808f9",
-    "published_at": "2026-12-14T02:26:51Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_jav321_metadata-v0.1.1/sakuramedia_jav321_metadata-0.1.1.zip",
+    "sha256": "b58d04b7c68a61b692a48f3209b0d6e6dac1e197313a3c3ab07a74e9587f753d",
+    "published_at": "2026-12-26T12:49:23Z"
   }
 }

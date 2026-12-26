@@ -10,11 +10,11 @@
   ],
   "official": true,
   "latest": {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "host_api_version": 20,
-    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_avmoo_metadata-v0.3.0/sakuramedia_avmoo_metadata-0.3.0.zip",
-    "sha256": "1614c1f6218ab8a4e5a2d6862aab75866763c084e7f43e0efda697d412ad41e1",
-    "published_at": "2026-12-14T02:26:40Z"
+    "download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_avmoo_metadata-v0.3.1/sakuramedia_avmoo_metadata-0.3.1.zip",
+    "sha256": "f05767eb97e9f10f310f3f038c91f1b52f96201b70b9fbedf908bbb8f6e6082a",
+    "published_at": "2026-12-26T12:49:09Z"
   },
   "display_name_i18n": {
     "zh-CN": "AVMOO",

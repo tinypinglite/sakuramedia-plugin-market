@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.0",
-  "name": "FC2DB v0.1.0",
-  "body": "## 🎉 新功能\n- **新增 FC2DB 元数据来源**：专注 FC2-PPV 影片，按商品号提供日文标题、发行日期、时长、卖家、女优、标签与封面。\n- **高覆盖女优与标签补全**：女优与标签识别覆盖率较高，封面图支持直连下载，无需日本 IP。\n\n## 📝 已知限制\n- 封面为正方形裁切格式且源站不含简介与剧照，建议在多源配置中排在 FC2 官方源之后，用来自动补全女优、卖家与标签。\n\n## ⚠️ 兼容性变化\n- 需要后端升级到 **v0.18.0** 及以上版本，旧版后端无法加载此版本。\n",
-  "published_at": "2026-12-14T02:26:53Z",
+  "tag_name": "v0.1.1",
+  "name": "FC2DB v0.1.1",
+  "body": "## 🐛 问题修复\n- 修复最小请求间隔限制未生效的问题，现在元数据抓取请求会严格按配置的间隔限速，降低触发站点限流或拦截的风险；同时图片下载不计入请求间隔，避免拖慢图片加载。\n\n## ✨ 体验优化\n- 更新插件设置中请求间隔项的名称和说明，配置含义更清晰。\n",
+  "published_at": "2026-12-26T12:49:21Z",
   "assets": [
     {
-      "name": "sakuramedia_fc2db_metadata-0.1.0.zip",
-      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2db_metadata-v0.1.0/sakuramedia_fc2db_metadata-0.1.0.zip",
-      "digest": "sha256:04e8998885354a3dc80adc7f1136f153df8ac913e90c245e72491523f751b480"
+      "name": "sakuramedia_fc2db_metadata-0.1.1.zip",
+      "browser_download_url": "https://github.com/tinypinglite/sakuramedia-open-plugins/releases/download/sakuramedia_fc2db_metadata-v0.1.1/sakuramedia_fc2db_metadata-0.1.1.zip",
+      "digest": "sha256:e99cfb23bcd86896ec8900b83b2ec0fc2270cb4ed2c64de4af28aac91774fe83"
     }
   ]
 }
